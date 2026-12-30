@@ -1,0 +1,43 @@
+{
+  "id": "charlotte-riddell",
+  "name": "Charlotte Riddell",
+  "aliases": [
+    "Charlotte Cowan",
+    "Charlotte Eliza Lawson Cowan",
+    "Charlotte Eliza Lawson Riddell",
+    "Charlotte Elizabeth Lawson Cowan",
+    "Charlotte Elizabeth Lawson Riddell",
+    "F. G. Trafford",
+    "J. H. Riddell",
+    "J.H. Riddell",
+    "Mrs J. H. Riddell",
+    "Mrs. J. H. Riddell",
+    "Mrs. Riddell",
+    "Rainey Hawthorne",
+    "ഷാർലറ്റ് റിഡൽ"
+  ],
+  "bio": "Irish novelist, editor. Born in 1832, died in 1906.",
+  "bio_license": "CC0-1.0",
+  "born": 1832,
+  "died": 1906,
+  "nationality": [
+    "United Kingdom of Great Britain and Ireland"
+  ],
+  "occupations": [
+    "writer",
+    "editor",
+    "novelist"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Charlotte_Riddell_in_1875.jpg",
+    "credit": "Elliott & Fry photograph, by courtesy of Jennifer Carnell",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Charlotte_Riddell_in_1875.jpg"
+  },
+  "wikidata": "Q5086114",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Charlotte_Riddell"
+  }
+}

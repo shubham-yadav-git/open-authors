@@ -1,0 +1,31 @@
+{
+  "id": "john-mullan",
+  "name": "John Mullan",
+  "aliases": [],
+  "bio": "British professor of English literature and literary critic. Born in 1958.",
+  "bio_license": "CC0-1.0",
+  "born": 1958,
+  "died": null,
+  "nationality": [
+    "United Kingdom"
+  ],
+  "occupations": [
+    "literary critic",
+    "editing staff",
+    "journalist",
+    "scholar of English"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/HistFest_250_Years_of_Jane_Austen_with_John_Mullan_%28sq_cropped%29.png",
+    "credit": "British Library",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:HistFest_250_Years_of_Jane_Austen_with_John_Mullan_(sq_cropped).png"
+  },
+  "wikidata": "Q6249752",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/John_Mullan_%28academic%29"
+  },
+  "edited": true
+}

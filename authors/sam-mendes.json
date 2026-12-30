@@ -1,0 +1,40 @@
+{
+  "id": "sam-mendes",
+  "name": "Sam Mendes",
+  "aliases": [
+    "Samuel Alexander \"Sam\" Mendes",
+    "Samuel Alexander Mendes",
+    "Sir Samuel Alexander Mendes",
+    "سام مینڈس",
+    "सॅम मेंडेस",
+    "सैम मेंडेस",
+    "স্যাম মেন্ডেজ",
+    "ਸੈਮ ਮੈਂਡੇਸ",
+    "சாம் மெண்டெசு"
+  ],
+  "bio": "British stage and film director. Born in 1965.",
+  "bio_license": "CC0-1.0",
+  "born": 1965,
+  "died": null,
+  "nationality": [
+    "United Kingdom"
+  ],
+  "occupations": [
+    "theatre director",
+    "film director",
+    "television director",
+    "television producer"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Sam_Mendes_in_2022_%28cropped%29.jpg/500px-Sam_Mendes_in_2022_%28cropped%29.jpg",
+    "credit": "Frankie Fouganthin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sam_Mendes_in_2022_(cropped).jpg"
+  },
+  "wikidata": "Q223233",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Sam_Mendes"
+  }
+}

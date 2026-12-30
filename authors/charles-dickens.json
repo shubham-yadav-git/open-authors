@@ -1,0 +1,53 @@
+{
+  "id": "charles-dickens",
+  "name": "Charles Dickens",
+  "aliases": [
+    "Boz",
+    "C. Dickens",
+    "Charles John Huffam Dickens",
+    "Dickens",
+    "چارلس ڈکنز",
+    "चार्ल्स डिकन्स",
+    "चार्ल्स डिकेंस",
+    "চার্লস ডিকেন্স",
+    "চাৰ্লচ ডিকেঞ্চ",
+    "ਚਾਰਲਜ਼ ਡਿਕਨਜ਼",
+    "ଚାର୍ଲ୍ସ ଡିକେନ୍ସ",
+    "சார்லஸ் டிக்கின்ஸ்",
+    "చార్లెస్ డికెన్స్",
+    "ಚಾರ್ಲ್ಸ್‌ ಡಿಕನ್ಸ್",
+    "ചാൾസ് ഡിക്കെൻസ്"
+  ],
+  "bio": "English novelist and social critic. Born in 1812, died in 1870. Known for The Pickwick Papers, Oliver Twist, A Christmas Carol, David Copperfield, Bleak House.",
+  "bio_license": "CC0-1.0",
+  "born": 1812,
+  "died": 1870,
+  "nationality": [
+    "United Kingdom of Great Britain and Ireland"
+  ],
+  "occupations": [
+    "writer",
+    "novelist",
+    "journalist",
+    "social critic"
+  ],
+  "works": [
+    "The Pickwick Papers",
+    "Oliver Twist",
+    "A Christmas Carol",
+    "David Copperfield",
+    "Bleak House"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Dickens_Gurney_head.jpg/500px-Dickens_Gurney_head.jpg",
+    "credit": "Jeremiah Gurney",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Dickens_Gurney_head.jpg"
+  },
+  "wikidata": "Q5686",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Charles_Dickens",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%9A%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B2%E0%A5%8D%E0%A4%B8_%E0%A4%A1%E0%A4%BF%E0%A4%95%E0%A5%87%E0%A4%82%E0%A4%B8"
+  }
+}

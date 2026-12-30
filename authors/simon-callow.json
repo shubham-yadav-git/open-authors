@@ -1,0 +1,33 @@
+{
+  "id": "simon-callow",
+  "name": "Simon Callow",
+  "aliases": [
+    "Simon Phillip Hugh Callow",
+    "সাইমন ক্যালো"
+  ],
+  "bio": "British actor. Born in 1949.",
+  "bio_license": "CC0-1.0",
+  "born": 1949,
+  "died": null,
+  "nationality": [
+    "United Kingdom"
+  ],
+  "occupations": [
+    "actor",
+    "character actor",
+    "stage actor",
+    "film actor"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Simon_Callow.jpg/500px-Simon_Callow.jpg",
+    "credit": "Ash",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Simon_Callow.jpg"
+  },
+  "wikidata": "Q731187",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Simon_Callow"
+  }
+}

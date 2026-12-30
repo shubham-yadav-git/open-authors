@@ -1,0 +1,36 @@
+{
+  "id": "algernon-blackwood",
+  "name": "Algernon Blackwood",
+  "aliases": [
+    "Algernon Henry Blackwood"
+  ],
+  "bio": "English short story writer and novelist. Born in 1869, died in 1951. Known for The Willows, The Wendigo.",
+  "bio_license": "CC0-1.0",
+  "born": 1869,
+  "died": 1951,
+  "nationality": [
+    "United Kingdom",
+    "United Kingdom of Great Britain and Ireland"
+  ],
+  "occupations": [
+    "writer",
+    "novelist",
+    "journalist",
+    "reporter"
+  ],
+  "works": [
+    "The Willows",
+    "The Wendigo"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Picture_of_Algernon_Blackwood.jpg/500px-Picture_of_Algernon_Blackwood.jpg",
+    "credit": "Unknown author Unknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Picture_of_Algernon_Blackwood.jpg"
+  },
+  "wikidata": "Q507991",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Algernon_Blackwood"
+  }
+}

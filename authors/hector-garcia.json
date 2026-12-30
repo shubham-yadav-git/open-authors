@@ -1,0 +1,27 @@
+{
+  "id": "hector-garcia",
+  "name": "Héctor García",
+  "aliases": [
+    "Hector Garcia"
+  ],
+  "bio": "Spanish engineer and writer. Born in 1981. Co-author of Ikigai.",
+  "bio_license": "CC0-1.0",
+  "born": 1981,
+  "died": null,
+  "nationality": [
+    "Spain"
+  ],
+  "occupations": [
+    "computer scientist",
+    "blogger",
+    "engineer",
+    "photographer"
+  ],
+  "works": [
+    "Ikigai"
+  ],
+  "photo": null,
+  "wikidata": "Q28708778",
+  "wikipedia": {},
+  "edited": true
+}
