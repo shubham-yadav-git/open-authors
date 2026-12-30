@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Authors</title>
+<meta name="description" content="Browse open author details: names in many scripts, short texts and freely licensed photos.">
+<style>
+:root { color-scheme: light dark; --bg: light-dark(#fff, #16181b); --soft: light-dark(#f2f3f5, #24272c); --text: light-dark(#1b1d20, #e8e9eb); --muted: light-dark(#5c626b, #a0a6af); --line: light-dark(#d9dce1, #3a3e45); --link: light-dark(#0b57b7, #8ab8f5); }
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 1200px; padding: 24px 16px 48px; background: var(--bg); color: var(--text); font: 16px/1.5 system-ui, sans-serif; }
+h1, h2, h3, p { margin: 0; }
+h1 { font-size: 28px; }
+a { color: var(--link); }
+:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+.muted { color: var(--muted); }
+.controls { position: sticky; top: 0; z-index: 1; display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; padding: 12px 0; margin-top: 12px; background: var(--bg); border-bottom: 1px solid var(--line); }
+input[type=search], select, button.plain { font: inherit; color: inherit; background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; }
+input[type=search] { flex: 1 1 260px; min-width: 0; }
+select { max-width: 100%; }
+#count { padding: 12px 0; }
+#list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); gap: 12px; }
+#list li { min-width: 0; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.open { display: flex; gap: 12px; width: 100%; padding: 12px; border: 0; background: none; color: inherit; font: inherit; text-align: start; cursor: pointer; }
+.open:hover { background: var(--soft); }
+.open:focus-visible { outline-offset: -2px; }
+.open > span { min-width: 0; overflow-wrap: anywhere; }
+.open b, .open small { display: block; }
+.pic { flex: none; width: 72px; height: 90px; border-radius: 4px; background: var(--soft); color: var(--muted); object-fit: cover; object-position: top; display: grid; place-items: center; font-size: 22px; }
+.credit { font-size: 12px; color: var(--muted); padding: 0 12px 8px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.credit a { color: inherit; }
+.tag { display: inline-block; font-size: 12px; background: var(--soft); border: 1px solid var(--line); border-radius: 4px; padding: 0 6px; }
+dialog { width: min(680px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); overflow: auto; border: 1px solid var(--line); border-radius: 10px; padding: 20px; background: var(--bg); color: var(--text); overflow-wrap: anywhere; }
+dialog::backdrop { background: rgb(0 0 0 / .5); }
+.top { display: flex; justify-content: space-between; align-items: start; gap: 12px; }
+dialog .pic { width: 160px; height: 200px; font-size: 44px; margin-top: 12px; }
+dialog .credit { padding: 4px 0 0; white-space: normal; }
+dialog .bio { margin-top: 16px; }
+dl { margin: 16px 0 0; }
+dt { font-size: 14px; color: var(--muted); }
+dd { margin: 0 0 12px; }
+.names { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.names li { background: var(--soft); border-radius: 4px; padding: 2px 8px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Open Authors</h1>
+  <p class="muted">Names in many scripts, short texts and freely licensed photos. <a href="https://github.com/shubham-yadav-git/open-authors">Add or correct an author</a>. Data: <a href="dist/authors.json">authors.json</a>, <a href="dist/index.json">index.json</a>.</p>
+</header>
+<main>
+  <div class="controls">
+    <input type="search" id="q" placeholder="Search a name in any script, or a book title" aria-label="Search authors">
+    <select id="country" aria-label="Country"><option value="">All countries</option></select>
+    <label><input type="checkbox" id="shared"> Shared names</label>
+    <label><input type="checkbox" id="nophoto"> No photo</label>
+  </div>
+  <p id="count" class="muted" role="status">Loading…</p>
+  <ul id="list"></ul>
+</main>
+<dialog id="detail" aria-labelledby="detail-name"></dialog>
+<noscript>This page needs JavaScript. The data is in dist/authors.json.</noscript>
+<script>
+// Same rule as norm() in tools/build.py. Keep the two in step.
+function norm(s) {
+  s = s.normalize("NFKC").toLowerCase().replace(/ß/g, "ss").replace(/ς/g, "σ");
+  if (/[a-z]/.test(s)) s = s.normalize("NFKD").replace(/[^\P{M}\p{Mc}\p{Me}]/gu, "");
+  return s.replace(/[^\p{L}\p{M}\p{N}]/gu, "");
+}
+
+const $ = id => document.getElementById(id);
+const dialog = $("detail");
+let authors = {}, items = [];
+
+// Text always goes in as text nodes: author files come from many contributors.
+function el(tag, props = {}, ...kids) {
+  const e = Object.assign(document.createElement(tag), props);
+  e.append(...kids.filter(k => k != null));
+  return e;
+}
+function link(url, text) {
+  return /^https?:\/\//i.test(url || "") ? el("a", { href: url, target: "_blank", rel: "noopener" }, text) : text;
+}
+const year = y => y < 0 ? `${-y} BCE` : String(y);
+function years(a) {
+  if (a.born != null && a.died != null) return `${year(a.born)} – ${year(a.died)}`;
+  if (a.born != null) return `Born ${year(a.born)}`;
+  return a.died != null ? `Died ${year(a.died)}` : "";
+}
+function picture(a) {
+  const initials = () => {
+    const words = a.name.split(/\s+/).filter(Boolean);
+    const ends = words.length > 1 ? [words[0], words.at(-1)] : words;
+    return el("span", { className: "pic", ariaHidden: "true" }, ends.map(w => [...w][0]).join(""));
+  };
+  if (!a.photo) return initials();
+  const img = el("img", { className: "pic", alt: "", loading: "lazy", width: 72, height: 90 });
+  img.onerror = () => img.replaceWith(initials());
+  img.src = a.photo.url;
+  return img;
+}
+function credit(p) {
+  return el("p", { className: "credit", title: `${p.credit}, ${p.license}` },
+    "Photo: ", link(p.source, p.credit), ", ", link(p.license_url, p.license));
+}
+
+function card(a, shared) {
+  const button = el("button", { className: "open", type: "button" }, picture(a),
+    el("span", {},
+      el("b", { dir: "auto" }, a.name),
+      el("small", { className: "muted" }, years(a)),
+      el("small", { className: "muted" }, (a.occupations || []).slice(0, 3).join(", ")),
+      shared ? el("span", { className: "tag" }, "shared name") : null));
+  button.onclick = () => { location.hash = a.id; };
+  return el("li", {}, button, a.photo ? credit(a.photo) : null);
+}
+
+function show(a, shared) {
+  const rows = el("dl");
+  const row = (label, value) => rows.append(el("dt", {}, label), el("dd", {}, value));
+  const list = (label, values) => { if (values?.length) row(label, values.join(", ")); };
+  if (years(a)) row("Years", years(a));
+  list("Country", a.nationality);
+  list("Occupation", a.occupations);
+  list("Works", a.works);
+  if (a.aliases?.length) row(`Other names (${a.aliases.length})`,
+    el("ul", { className: "names" }, ...a.aliases.map(n => el("li", { dir: "auto" }, n))));
+  const links = [];
+  if (a.wikidata) links.push(link(`https://www.wikidata.org/wiki/${a.wikidata}`, "Wikidata"));
+  for (const [lang, url] of Object.entries(a.wikipedia || {})) links.push(link(url, `Wikipedia (${lang})`));
+  links.push(link(`https://github.com/shubham-yadav-git/open-authors/blob/main/authors/${a.id}.json`, "Source file"));
+  row("Links", el("span", {}, ...links.flatMap((l, i) => i ? [" · ", l] : [l])));
+
+  const close = el("button", { className: "plain", type: "button" }, "Close");
+  close.onclick = () => dialog.close();
+  dialog.replaceChildren(
+    el("div", { className: "top" }, el("h2", { id: "detail-name", dir: "auto" }, a.name), close),
+    ...(shared ? [el("p", {}, el("span", { className: "tag" }, "shared name"), " Several known people use this name. Check a book title too.")] : []),
+    picture(a), ...(a.photo ? [credit(a.photo)] : []),
+    ...(a.bio ? [el("p", { className: "bio", dir: "auto" }, a.bio)] : []),
+    rows);
+  if (!dialog.open) dialog.showModal();
+  dialog.scrollTop = 0;
+}
+
+function filter() {
+  const raw = $("q").value.trim(), q = norm(raw), country = $("country").value;
+  let n = 0;
+  for (const i of items) {
+    const ok = (!raw || (q !== "" && i.keys.some(k => k.includes(q)))) &&
+      (!country || (i.a.nationality || []).includes(country)) &&
+      (!$("shared").checked || i.shared) && (!$("nophoto").checked || !i.a.photo);
+    i.node.hidden = !ok;
+    n += ok;
+  }
+  $("count").textContent = n ? `${n} of ${items.length} authors` : "No authors match. Try fewer letters or clear the filters.";
+}
+
+function route() {
+  let id = location.hash.slice(1);
+  try { id = decodeURIComponent(id); } catch {}
+  const item = items.find(i => i.a.id === id);
+  if (item) show(item.a, item.shared);
+  else if (dialog.open) dialog.close();
+}
+
+async function load(path) {
+  const r = await fetch(path);
+  if (!r.ok) throw new Error(`${path}: ${r.status}`);
+  return r.json();
+}
+
+async function start() {
+  let index;
+  try {
+    [authors, index] = await Promise.all([load("dist/authors.json"), load("dist/index.json")]);
+  } catch (e) {
+    $("count").textContent = location.protocol === "file:"
+      ? "Browsers block data loading from a local file. Run python3 -m http.server in this folder and open http://localhost:8000."
+      : `Could not load the author data (${e.message}). Reload the page to try again.`;
+    return;
+  }
+  const spellings = {};
+  for (const [key, ids] of Object.entries(index.names)) for (const id of ids) (spellings[id] ||= []).push(key);
+  const shared = new Set(index.ambiguous.flatMap(key => index.names[key] || []));
+  items = Object.values(authors).sort((a, b) => a.name.localeCompare(b.name)).map(a => ({
+    a, shared: shared.has(a.id), node: card(a, shared.has(a.id)),
+    keys: [...(spellings[a.id] || []), ...(a.works || []).map(norm)],
+  }));
+  $("list").append(...items.map(i => i.node));
+  const countries = [...new Set(items.flatMap(i => i.a.nationality || []))].sort((a, b) => a.localeCompare(b));
+  $("country").append(...countries.map(c => el("option", { value: c }, c)));
+  for (const id of ["q", "country", "shared", "nophoto"]) $(id).addEventListener("input", filter);
+  filter();
+  addEventListener("hashchange", route);
+  route();
+}
+dialog.addEventListener("click", e => { if (e.target === dialog) dialog.close(); });
+dialog.addEventListener("close", () => { if (location.hash) history.replaceState(null, "", location.pathname + location.search); });
+start();
+</script>
+</body>
+</html>

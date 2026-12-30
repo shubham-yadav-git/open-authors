@@ -2,6 +2,8 @@
 
 Open author details for audiobook and book apps: names in many scripts, a short text and a freely licensed photo. All authors are welcome, Indian and international.
 
+**Browse:** https://shubham-yadav-git.github.io/open-authors/ (`index.html`; to run it locally: `python3 -m http.server`)
+
 - `authors/*.json`: one file per author. Edit these.
 - `dist/authors.json`: all authors in one file, by id.
 - `dist/index.json`: `names` maps a simplified spelling to author ids. `ambiguous` lists names shared by several known people.
