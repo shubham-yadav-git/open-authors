@@ -13,7 +13,14 @@
     "editor"
   ],
   "works": [],
-  "photo": null,
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Aylmer_Maude_%281858-1938%29.jpg",
+    "credit": "Lafayette photography studio",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aylmer_Maude_(1858-1938).jpg"
+  },
   "wikidata": "Q18730012",
-  "wikipedia": {}
+  "wikipedia": {},
+  "edited": true
 }
