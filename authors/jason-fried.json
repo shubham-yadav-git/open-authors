@@ -14,9 +14,16 @@
   "works": [
     "ReWork"
   ],
-  "photo": null,
+  "photo": {
+    "url": "https://live.staticflickr.com/3096/2898988106_898dc86eee_z.jpg",
+    "credit": "Jemima G",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/jemimagibbons/2898988106/"
+  },
   "wikidata": "Q23795888",
   "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Jason_Fried"
-  }
+  },
+  "edited": true
 }

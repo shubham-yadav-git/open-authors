@@ -13,7 +13,14 @@
   "works": [
     "The Thrilling Adventure Hour"
   ],
-  "photo": null,
+  "photo": {
+    "url": "https://live.staticflickr.com/65535/54459669792_7312e4f1a0_z.jpg",
+    "credit": "Gage Skidmore",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source": "https://www.flickr.com/photos/gageskidmore/54459669792/"
+  },
   "wikidata": null,
-  "wikipedia": {}
+  "wikipedia": {},
+  "edited": true
 }

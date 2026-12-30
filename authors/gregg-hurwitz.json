@@ -21,9 +21,16 @@
     "Batman: The Dark Knight",
     "Penguin: Pain and Prejudice"
   ],
-  "photo": null,
+  "photo": {
+    "url": "https://live.staticflickr.com/4179/33746797163_0bed1d8b64_z.jpg",
+    "credit": "Embajada de EEUU en Argentina",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/embajadaeeuubuenosaires/33746797163/"
+  },
   "wikidata": "Q1545030",
   "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Gregg_Hurwitz"
-  }
+  },
+  "edited": true
 }

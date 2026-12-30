@@ -11,9 +11,16 @@
     "screenwriter"
   ],
   "works": [],
-  "photo": null,
+  "photo": {
+    "url": "https://live.staticflickr.com/7621/16870689368_e1a4176d99_z.jpg",
+    "credit": "Gage Skidmore",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source": "https://www.flickr.com/photos/gageskidmore/16870689368/"
+  },
   "wikidata": "Q140689656",
   "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Ben_Blacker"
-  }
+  },
+  "edited": true
 }

@@ -9,7 +9,14 @@
   "nationality": [],
   "occupations": [],
   "works": [],
-  "photo": null,
+  "photo": {
+    "url": "https://live.staticflickr.com/1787/42619251975_f99d0d5c42_z.jpg",
+    "credit": "MEET Digital Culture Center",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source": "https://www.flickr.com/photos/meetthemediaguru/42619251975/"
+  },
   "wikidata": "Q115671422",
-  "wikipedia": {}
+  "wikipedia": {},
+  "edited": true
 }
