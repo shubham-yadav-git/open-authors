@@ -52,6 +52,7 @@ def photos(files):
             if not p.get("imageinfo"): continue
             ii = p["imageinfo"][0]; m = {k: plain(str(v["value"])) for k, v in ii["extmetadata"].items()}
             lic, credit = m.get("LicenseShortName", ""), m.get("Artist") or m.get("Credit") or ""
+            credit = re.sub(r"^(Unknown author)( \1)+", r"\1", credit)  # Commons repeats this in hidden text
             url = ii.get("thumburl", "").split("?")[0]
             if FREE.match(lic) and credit and re.search(r"\.(jpe?g|png)$", url, re.I):
                 out[back.get(p["title"], p["title"])[5:].replace("_", " ")] = dict(url=url, credit=credit[:200], license=lic, license_url=m.get("LicenseUrl") or None, source=ii["descriptionurl"])
