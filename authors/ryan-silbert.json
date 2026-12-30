@@ -15,9 +15,16 @@
     "film director"
   ],
   "works": [],
-  "photo": null,
+  "photo": {
+    "url": "https://shubham-yadav-git.github.io/open-authors/photos/ryan-silbert.jpg",
+    "credit": "Alan Langford (cropped)",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ryan_Silbert,_Ian_Harnarine,_Genie_Awards_2012_(6822699178).jpg"
+  },
   "wikidata": "Q65747560",
   "wikipedia": {
     "en": "https://en.wikipedia.org/wiki/Ryan_Silbert"
-  }
+  },
+  "edited": true
 }

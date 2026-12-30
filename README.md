@@ -7,6 +7,7 @@ Open author details for audiobook and book apps: names in many scripts, a short 
 - `authors/*.json`: one file per author. Edit these.
 - `dist/authors.json`: all authors in one file, by id.
 - `dist/index.json`: `names` maps a simplified spelling to author ids. `ambiguous` lists names shared by several known people.
+- `photos/`: cropped photos only. All other photos are links. Say `(cropped)` in the credit.
 - `shared-names.json`: names that belong to more than one known person.
 
 ## Use it in an app
