@@ -1,0 +1,58 @@
+{
+  "id": "robert-louis-stevenson",
+  "name": "Robert Louis Stevenson",
+  "aliases": [
+    "R. L. Stevenson",
+    "RL Stevenson",
+    "RL Stivenson",
+    "RLS",
+    "Robert Lewis Balfour Stevenson",
+    "Robert Loui Sitivensin",
+    "Robert Louis Balfour Stevenson",
+    "Robert Lui Stivenson",
+    "Robert Luis Stivensoni",
+    "Shih-ti-wen-sheng",
+    "Stivenson",
+    "رابرٹ لوئس اسٹیونسن",
+    "रॉबर्ट लुई स्टीवन्सन",
+    "रॉबर्ट लुईस स्टीवेन्सन",
+    "রবার্ট লুইস স্টিভেন্সন",
+    "ৰবাৰ্ট লুই ষ্টিভেনছন",
+    "ਰਾਬਰਟ ਲੂਈ ਸਟੀਵਨਸਨ",
+    "ஆர். எல். இசுட்டீவன்சன்",
+    "రోబెర్ట్ లూయిస్ స్టీవెన్సన్",
+    "റോബർട്ട് ലൂയി സ്റ്റീവൻസൺ"
+  ],
+  "bio": "Scottish novelist and poet. Born in 1850, died in 1894. Known for Treasure Island, Kidnapped, Strange Case of Dr Jekyll and Mr Hyde, A Child's Garden of Verses, Prince Otto.",
+  "bio_license": "CC0-1.0",
+  "born": 1850,
+  "died": 1894,
+  "nationality": [
+    "United Kingdom of Great Britain and Ireland",
+    "United Kingdom"
+  ],
+  "occupations": [
+    "poet",
+    "essayist",
+    "novelist",
+    "short story writer"
+  ],
+  "works": [
+    "Treasure Island",
+    "Kidnapped",
+    "Strange Case of Dr Jekyll and Mr Hyde",
+    "A Child's Garden of Verses",
+    "Prince Otto"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Robert_Louis_Stevenson_by_Henry_Walter_Barnett_bw.jpg/500px-Robert_Louis_Stevenson_by_Henry_Walter_Barnett_bw.jpg",
+    "credit": "Henry Walter Barnett",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Robert_Louis_Stevenson_by_Henry_Walter_Barnett_bw.jpg"
+  },
+  "wikidata": "Q1512",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Robert_Louis_Stevenson"
+  }
+}

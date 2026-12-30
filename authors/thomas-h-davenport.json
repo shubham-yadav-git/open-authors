@@ -1,0 +1,28 @@
+{
+  "id": "thomas-h-davenport",
+  "name": "Thomas H. Davenport",
+  "aliases": [],
+  "bio": "American academic and writer. Born in 1954.",
+  "bio_license": "CC0-1.0",
+  "born": 1954,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "business theorist",
+    "university teacher"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Tom-Davenport-photo-2025.png/500px-Tom-Davenport-photo-2025.png",
+    "credit": "Shawn Read",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tom-Davenport-photo-2025.png"
+  },
+  "wikidata": "Q7790278",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Thomas_H._Davenport"
+  }
+}

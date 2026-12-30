@@ -1,0 +1,31 @@
+{
+  "id": "charlamagne-tha-god",
+  "name": "Charlamagne tha God",
+  "aliases": [
+    "Lenard Larry McKelvey",
+    "Lenard McKelvey"
+  ],
+  "bio": "American radio personality. Born in 1978.",
+  "bio_license": "CC0-1.0",
+  "born": 1978,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "radio personality",
+    "television personality"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Charlamagne_tha_God_crop.jpg/500px-Charlamagne_tha_God_crop.jpg",
+    "credit": "Dave Hubelbank",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Charlamagne_tha_God_crop.jpg"
+  },
+  "wikidata": "Q16203002",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Charlamagne_tha_God"
+  }
+}

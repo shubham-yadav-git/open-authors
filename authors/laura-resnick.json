@@ -1,0 +1,31 @@
+{
+  "id": "laura-resnick",
+  "name": "Laura Resnick",
+  "aliases": [
+    "Laura Leone"
+  ],
+  "bio": "American writer. Born in 1962.",
+  "bio_license": "CC0-1.0",
+  "born": 1962,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "novelist",
+    "science fiction writer",
+    "writer"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Laura_Resnick_crop.jpg",
+    "credit": "Laura_Resnick.jpg : Steven derivative work: GrV ( talk )",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Laura_Resnick_crop.jpg"
+  },
+  "wikidata": "Q6499342",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Laura_Resnick"
+  }
+}

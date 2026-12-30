@@ -1,0 +1,54 @@
+{
+  "id": "mark-twain",
+  "name": "Mark Twain",
+  "aliases": [
+    "Louis de Conte",
+    "Quintus Curtius Snodgrass",
+    "Samuel Clemens",
+    "Samuel L. Clemens",
+    "Samuel Langhorne Clemens",
+    "Thomas Jefferson Snodgrass",
+    "مارک ٹوین",
+    "मार्क ट्वेन",
+    "मार्क ट्वैन",
+    "सेम्युअल लेन्गहोर्न क्लेमेन्स",
+    "মাৰ্ক টোৱেইন",
+    "স্যামুয়েল ল্যাঙ্গহোর্ণ ক্লিমেন্স",
+    "ਮਾਰਕ ਟਵੇਨ",
+    "માર્ક ટ્વેઇન",
+    "ମାର୍କ ଟ୍ୱାଇନ",
+    "மார்க் டுவெய்ன்",
+    "మార్క్ ట్వెయిన్",
+    "ಮಾರ್ಕ್ ಟ್ವೇನ್",
+    "മാർക് ട്വയിൻ"
+  ],
+  "bio": "American author and humorist. Born in 1835, died in 1910. Known for Adventures of Huckleberry Finn, The Adventures of Tom Sawyer.",
+  "bio_license": "CC0-1.0",
+  "born": 1835,
+  "died": 1910,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "journalist",
+    "novelist",
+    "autobiographer",
+    "teacher"
+  ],
+  "works": [
+    "Adventures of Huckleberry Finn",
+    "The Adventures of Tom Sawyer"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/MarkTwain.LOC.jpg/500px-MarkTwain.LOC.jpg",
+    "credit": "Unknown author Unknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:MarkTwain.LOC.jpg"
+  },
+  "wikidata": "Q7245",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Mark_Twain",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%95_%E0%A4%9F%E0%A5%8D%E0%A4%B5%E0%A5%88%E0%A4%A8"
+  }
+}

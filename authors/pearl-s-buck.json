@@ -1,0 +1,68 @@
+{
+  "id": "pearl-s-buck",
+  "name": "Pearl S. Buck",
+  "aliases": [
+    "Bīrl Bak",
+    "Chen-chu Sai",
+    "John Sedges",
+    "Parla Baka",
+    "Pearl Buck",
+    "Pearl Comfort Sydenstricker",
+    "Pearl Comfort Sydenstricker Buck",
+    "Pearl Sydenstricker",
+    "Pearl Sydenstricker Buck",
+    "Pearl Sydenstricker Buck Walsh",
+    "Perl Bak",
+    "Pirl Bak",
+    "Pērl Es. Pak",
+    "Pērla Bak",
+    "Pērla S. Baka",
+    "Pŭrl Bŭk",
+    "Pʻŏl S. Bŏk",
+    "Sai Zhenzhu",
+    "Zhenzhu Sai",
+    "پرل ایس بک",
+    "पर्ल एस बक",
+    "पर्ल बक",
+    "পার্ল এস. বাক",
+    "পাৰ্ল এচ বাক",
+    "ਪਰਲ ਐੱਸ. ਬੱਕ",
+    "பெர்ல் பக்",
+    "పెర్ల్ ఎస్.బక్",
+    "ಪರ್ಲ್ ಎಸ್.ಬಕ್",
+    "പേൾ എസ്. ബക്ക്"
+  ],
+  "bio": "American novelist who spent much of her early life in China. She won the Nobel Prize in Literature in 1938. Born in 1892, died in 1973. Known for The Good Earth.",
+  "bio_license": "CC0-1.0",
+  "born": 1892,
+  "died": 1973,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "translator",
+    "novelist",
+    "autobiographer",
+    "human rights defender"
+  ],
+  "works": [
+    "The Exile",
+    "Fighting Angel",
+    "East Wind: West Wind",
+    "The Good Earth",
+    "Sons"
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Pearl_Buck_%28Nobel%29.jpg",
+    "credit": "Unknown (see print without name",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Pearl_Buck_(Nobel).jpg"
+  },
+  "wikidata": "Q80900",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Pearl_S._Buck",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B2_%E0%A4%8F%E0%A4%B8_%E0%A4%AC%E0%A4%95"
+  },
+  "edited": true
+}

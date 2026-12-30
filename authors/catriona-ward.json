@@ -1,0 +1,28 @@
+{
+  "id": "catriona-ward",
+  "name": "Catriona Ward",
+  "aliases": [],
+  "bio": "American and British writer. Born in 1982.",
+  "bio_license": "CC0-1.0",
+  "born": 1982,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "writer",
+    "actor"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Catriona_Ward_in_the_video_%27Catriona_Ward_-_Mirror_Bay%27.png/500px-Catriona_Ward_in_the_video_%27Catriona_Ward_-_Mirror_Bay%27.png",
+    "credit": "librairie mollat",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Catriona_Ward_in_the_video_%27Catriona_Ward_-_Mirror_Bay%27.png"
+  },
+  "wikidata": "Q76627632",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Catriona_Ward"
+  }
+}

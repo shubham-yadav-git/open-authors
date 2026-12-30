@@ -1,0 +1,28 @@
+{
+  "id": "andrew-pyper",
+  "name": "Andrew Pyper",
+  "aliases": [],
+  "bio": "Canadian writer. Born in 1968, died in 2025.",
+  "bio_license": "CC0-1.0",
+  "born": 1968,
+  "died": 2025,
+  "nationality": [
+    "Canada"
+  ],
+  "occupations": [
+    "lawyer",
+    "writer"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Andrew_Pyper_-_Eden_Mills_Writers_Festival_-_2015_%28DanH-6461%29_%28cropped%29.jpg/500px-Andrew_Pyper_-_Eden_Mills_Writers_Festival_-_2015_%28DanH-6461%29_%28cropped%29.jpg",
+    "credit": "Dan Harasymchuk",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Andrew_Pyper_-_Eden_Mills_Writers_Festival_-_2015_(DanH-6461)_(cropped).jpg"
+  },
+  "wikidata": "Q4758336",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Andrew_Pyper"
+  }
+}

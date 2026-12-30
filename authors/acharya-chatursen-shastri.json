@@ -1,0 +1,32 @@
+{
+  "id": "acharya-chatursen-shastri",
+  "name": "Acharya Chatursen Shastri",
+  "aliases": [
+    "आचार्य चतुरसेन",
+    "आचार्य चतुरसेन शास्त्री",
+    "আচার্য চতুরসেন শাস্ত্রী",
+    "ਅਚਾਰੀਆ ਚਤੁਰਸੇਨ ਸ਼ਾਸਤਰੀ",
+    "ଆଚାର୍ଯ୍ୟ ଚତୁରସେନ ଶାସ୍ତ୍ରୀ"
+  ],
+  "bio": "Indian novelist. Born in 1891, died in 1960.",
+  "bio_license": "CC0-1.0",
+  "born": 1891,
+  "died": 1960,
+  "nationality": [
+    "India",
+    "British Raj",
+    "Dominion of India"
+  ],
+  "occupations": [
+    "author",
+    "Ayurveda practitioner",
+    "writer"
+  ],
+  "works": [],
+  "photo": null,
+  "wikidata": "Q4673524",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Chatursen_Shastri",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%9A%E0%A4%A4%E0%A5%81%E0%A4%B0%E0%A4%B8%E0%A5%87%E0%A4%A8"
+  }
+}

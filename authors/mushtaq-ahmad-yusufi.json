@@ -1,0 +1,35 @@
+{
+  "id": "mushtaq-ahmad-yusufi",
+  "name": "Mushtaq Ahmad Yusufi",
+  "aliases": [
+    "Huui",
+    "مشتاق احمد يوسفی",
+    "मुश्ताक़ अहमद यूसुफ़ी",
+    "ਮੁਸ਼ਤਾਕ ਅਹਿਮਦ ਯੂਸਫ਼ੀ"
+  ],
+  "bio": "Urdu humorist. Born in 1923, died in 2018.",
+  "bio_license": "CC0-1.0",
+  "born": 1923,
+  "died": 2018,
+  "nationality": [
+    "British Raj",
+    "Pakistan"
+  ],
+  "occupations": [
+    "comedian",
+    "writer"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Mushtaq_Ahmed_Yusufi.jpg",
+    "credit": "M Saad Maqbool D.P.",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mushtaq_Ahmed_Yusufi.jpg"
+  },
+  "wikidata": "Q3630394",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Mushtaq_Ahmad_Yusufi",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A5%81%E0%A4%B6%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%95%E0%A4%BC_%E0%A4%85%E0%A4%B9%E0%A4%AE%E0%A4%A6_%E0%A4%AF%E0%A5%82%E0%A4%B8%E0%A5%81%E0%A4%AB%E0%A4%BC%E0%A5%80"
+  }
+}

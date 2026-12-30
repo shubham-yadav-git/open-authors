@@ -1,0 +1,53 @@
+{
+  "id": "jane-austen",
+  "name": "Jane Austen",
+  "aliases": [
+    "Ao-ssu-ting",
+    "Author of Sense and sensibility",
+    "Lady",
+    "جین آسٹن",
+    "जेन ऑस्टिन",
+    "जेन ऑस्टेन",
+    "জেন অষ্টিন",
+    "জেন অস্টেন",
+    "ਜੇਨ ਆਸਟਨ",
+    "ଜେନ ଅଷ୍ଟେନ",
+    "ஜேன் ஆஸ்டின்",
+    "జేన్ ఆస్టిన్",
+    "ಜೇನ್ ಆಸ್ಟಿನ್",
+    "ജെയ്ൻ ഓസ്റ്റെൻ"
+  ],
+  "bio": "English novelist. Born in 1775, died in 1817. Known for Pride and Prejudice, Emma, Persuasion, Sense and Sensibility.",
+  "bio_license": "CC0-1.0",
+  "born": 1775,
+  "died": 1817,
+  "nationality": [
+    "United Kingdom of Great Britain and Ireland"
+  ],
+  "occupations": [
+    "writer",
+    "short story writer",
+    "novelist",
+    "satirical novelist"
+  ],
+  "works": [
+    "Pride and Prejudice",
+    "Emma",
+    "Persuasion",
+    "Sense and Sensibility",
+    "Mansfield Park"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/CassandraAusten-JaneAusten%28c.1810%29_hires.jpg/500px-CassandraAusten-JaneAusten%28c.1810%29_hires.jpg",
+    "credit": "Cassandra Austen",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:CassandraAusten-JaneAusten(c.1810)_hires.jpg"
+  },
+  "wikidata": "Q36322",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Jane_Austen",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A5%87%E0%A4%A8_%E0%A4%86%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%BF%E0%A4%A8"
+  },
+  "edited": true
+}

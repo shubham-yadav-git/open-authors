@@ -1,0 +1,33 @@
+{
+  "id": "robert-j-sawyer",
+  "name": "Robert J. Sawyer",
+  "aliases": [
+    "Robert James Sawyer",
+    "Robert Sawyer"
+  ],
+  "bio": "Canadian science fiction writer. Born in 1960.",
+  "bio_license": "CC0-1.0",
+  "born": 1960,
+  "died": null,
+  "nationality": [
+    "Canada",
+    "United States"
+  ],
+  "occupations": [
+    "science fiction writer",
+    "screenwriter",
+    "writer"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Robert_j_sawyer_in_2005.jpg/500px-Robert_j_sawyer_in_2005.jpg",
+    "credit": "The original uploader was Drakkenfyre at English Wikipedia .",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Robert_j_sawyer_in_2005.jpg"
+  },
+  "wikidata": "Q362742",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Robert_J._Sawyer"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "james-patterson",
+  "name": "James Patterson",
+  "aliases": [
+    "James B. Patterson",
+    "James Brendan Patterson",
+    "جیمز پیٹرسن",
+    "জেমস প্যাটারসন"
+  ],
+  "bio": "American author. Born in 1947. Known for the Alex Cross novels.",
+  "bio_license": "CC0-1.0",
+  "born": 1947,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "film producer",
+    "philanthropist",
+    "screenwriter",
+    "television producer"
+  ],
+  "works": [
+    "Alex Cross",
+    "fiction"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/James_Patterson_at_the_Library_of_Congress_National_Book_Festival_on_August_24%2C_2024_%28cropped%29.jpg/500px-James_Patterson_at_the_Library_of_Congress_National_Book_Festival_on_August_24%2C_2024_%28cropped%29.jpg",
+    "credit": "Library of Congress Life",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:James_Patterson_at_the_Library_of_Congress_National_Book_Festival_on_August_24,_2024_(cropped).jpg"
+  },
+  "wikidata": "Q311671",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/James_Patterson"
+  },
+  "edited": true
+}

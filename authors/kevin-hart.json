@@ -1,0 +1,36 @@
+{
+  "id": "kevin-hart",
+  "name": "Kevin Hart",
+  "aliases": [
+    "Kevin Darnell Hart",
+    "کیون ہارٹ",
+    "কেভিন হার্ট",
+    "கெவின் ஹார்ட்",
+    "കെവിൻ ഹാർട്ട്"
+  ],
+  "bio": "American comedian and actor. Born in 1979.",
+  "bio_license": "CC0-1.0",
+  "born": 1979,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "comedian",
+    "actor",
+    "voice actor",
+    "film actor"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Kevin_Hart_2014_%28cropped_2%29.jpg/500px-Kevin_Hart_2014_%28cropped_2%29.jpg",
+    "credit": "Eva Rinaldi",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kevin_Hart_2014_(cropped_2).jpg"
+  },
+  "wikidata": "Q618352",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Kevin_Hart"
+  }
+}

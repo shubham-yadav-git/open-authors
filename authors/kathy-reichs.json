@@ -1,0 +1,41 @@
+{
+  "id": "kathy-reichs",
+  "name": "Kathy Reichs",
+  "aliases": [
+    "Kathleen J. Toelle",
+    "Kathleen Joan Toelle",
+    "Kathleen Joan Toelle Reichs",
+    "Kathleen Reichs"
+  ],
+  "bio": "American writer and forensic anthropologist. Born in 1948. Known for Break No Bones, Déjà Dead, Death du Jour, Deadly Decisions, Fatal Voyage.",
+  "bio_license": "CC0-1.0",
+  "born": 1948,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "forensic anthropologist",
+    "writer",
+    "university teacher",
+    "science fiction writer"
+  ],
+  "works": [
+    "Break No Bones",
+    "Déjà Dead",
+    "Death du Jour",
+    "Deadly Decisions",
+    "Fatal Voyage"
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/KathyReichs_september2013.jpg",
+    "credit": "Dieselmotorvagnar",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:KathyReichs_september2013.jpg"
+  },
+  "wikidata": "Q298221",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Kathy_Reichs"
+  }
+}

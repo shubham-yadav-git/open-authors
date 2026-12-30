@@ -1,0 +1,32 @@
+{
+  "id": "david-heinemeier-hansson",
+  "name": "David Heinemeier Hansson",
+  "aliases": [],
+  "bio": "Programmer, racing driver, creator of Ruby on Rails. Born in 1979. Known for Ruby on Rails.",
+  "bio_license": "CC0-1.0",
+  "born": 1979,
+  "died": null,
+  "nationality": [
+    "Kingdom of Denmark"
+  ],
+  "occupations": [
+    "computer scientist",
+    "racing automobile driver",
+    "software developer",
+    "blogger"
+  ],
+  "works": [
+    "Ruby on Rails"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/David_Heinemeier_Hansson_Driver_of_Abu_Dhabi_Proton_Racing%27s_Porsche_911_RSR_%2827225732035%29_%28cropped%29.jpg/500px-David_Heinemeier_Hansson_Driver_of_Abu_Dhabi_Proton_Racing%27s_Porsche_911_RSR_%2827225732035%29_%28cropped%29.jpg",
+    "credit": "David Merrett from Daventry, England",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:David_Heinemeier_Hansson_Driver_of_Abu_Dhabi_Proton_Racing%27s_Porsche_911_RSR_(27225732035)_(cropped).jpg"
+  },
+  "wikidata": "Q719413",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/David_Heinemeier_Hansson"
+  }
+}

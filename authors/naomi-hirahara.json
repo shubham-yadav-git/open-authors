@@ -1,0 +1,32 @@
+{
+  "id": "naomi-hirahara",
+  "name": "Naomi Hirahara",
+  "aliases": [],
+  "bio": "American journalist. Born in 1962. Known for We Are Here: 30 Inspiring Asian Americans and Pacific Islanders Who Shaped the United States.",
+  "bio_license": "CC0-1.0",
+  "born": 1962,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "writer",
+    "journalist",
+    "novelist",
+    "screenwriter"
+  ],
+  "works": [
+    "We Are Here: 30 Inspiring Asian Americans and Pacific Islanders Who Shaped the United States"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Naomi-Hirahara.jpg/500px-Naomi-Hirahara.jpg",
+    "credit": "Nhirahara",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Naomi-Hirahara.jpg"
+  },
+  "wikidata": "Q21034199",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Naomi_Hirahara"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "sarah-pekkanen",
+  "name": "Sarah Pekkanen",
+  "aliases": [],
+  "bio": "American author. Born in 1967.",
+  "bio_license": "CC0-1.0",
+  "born": 1967,
+  "died": null,
+  "nationality": [],
+  "occupations": [
+    "writer",
+    "journalist"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Gb-bookfest-2018-pekkanen-sarah-20180519-wp.jpg/500px-Gb-bookfest-2018-pekkanen-sarah-20180519-wp.jpg",
+    "credit": "Fuzheado",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gb-bookfest-2018-pekkanen-sarah-20180519-wp.jpg"
+  },
+  "wikidata": "Q32945276",
+  "wikipedia": {}
+}

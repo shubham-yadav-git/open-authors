@@ -1,0 +1,55 @@
+{
+  "id": "sigmund-freud",
+  "name": "Sigmund Freud",
+  "aliases": [
+    "Freud",
+    "Sigismund Freud",
+    "Sigismund Schlomo Freud",
+    "Sigmund Schlomo Freud",
+    "سیگمنڈ فرائڈ",
+    "ज़ीगमुंड फ़्रॉइड",
+    "सिग्मुंड फ्रॉइड",
+    "চিগ্‌মণ্ড ফ্ৰয়েড",
+    "সিগমুন্ড ফ্রয়েড",
+    "ਸਿਗਮੰਡ ਫ਼ਰਾਇਡ",
+    "ସିଗମଣ୍ଡ ଫ୍ରଏଡ଼",
+    "சிக்மண்ட் பிராய்ட்",
+    "సిగ్మండ్ ఫ్రాయిడ్",
+    "ಸಿಗ್ಮಂಡ್‌ ಫ್ರಾಯ್ಡ್‌",
+    "സിഗ്മണ്ട് ഫ്രോയിഡ്"
+  ],
+  "bio": "Austrian psychiatrist and founder of psychoanalysis. Born in 1856, died in 1939. Known for The Interpretation of Dreams, Civilization and Its Discontents, Totem and Taboo, Three Essays on the Theory of Sexuality, The Ego and the Id.",
+  "bio_license": "CC0-1.0",
+  "born": 1856,
+  "died": 1939,
+  "nationality": [
+    "Austrian Empire",
+    "Cisleithania",
+    "Austria"
+  ],
+  "occupations": [
+    "psychoanalyst",
+    "neurologist",
+    "essayist",
+    "physician"
+  ],
+  "works": [
+    "The Interpretation of Dreams",
+    "Civilization and Its Discontents",
+    "Totem and Taboo",
+    "Three Essays on the Theory of Sexuality",
+    "The Ego and the Id"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Sigmund_Freud%2C_by_Max_Halberstadt_%28cropped%29.jpg/500px-Sigmund_Freud%2C_by_Max_Halberstadt_%28cropped%29.jpg",
+    "credit": "Max Halberstadt",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Sigmund_Freud,_by_Max_Halberstadt_(cropped).jpg"
+  },
+  "wikidata": "Q9215",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Sigmund_Freud",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A4%BF%E0%A4%97%E0%A5%8D%E0%A4%AE%E0%A4%82%E0%A4%A1_%E0%A4%AB%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%AF%E0%A4%A1"
+  }
+}

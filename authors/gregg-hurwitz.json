@@ -1,0 +1,29 @@
+{
+  "id": "gregg-hurwitz",
+  "name": "Gregg Hurwitz",
+  "aliases": [
+    "Gregg Andrew Hurwitz"
+  ],
+  "bio": "Crime novel and comic writer. Born in 1973. Known for Batman: The Dark Knight, Penguin: Pain and Prejudice.",
+  "bio_license": "CC0-1.0",
+  "born": 1973,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "novelist",
+    "writer",
+    "screenwriter",
+    "film screenwriter"
+  ],
+  "works": [
+    "Batman: The Dark Knight",
+    "Penguin: Pain and Prejudice"
+  ],
+  "photo": null,
+  "wikidata": "Q1545030",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Gregg_Hurwitz"
+  }
+}

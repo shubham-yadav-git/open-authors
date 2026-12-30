@@ -1,0 +1,52 @@
+{
+  "id": "arundhati-roy",
+  "name": "Arundhati Roy",
+  "aliases": [
+    "Suzanna Arundhati Roy",
+    "اروندھتی رائے",
+    "अरुंधति राय",
+    "अरुंधती राय",
+    "अरुंधती रॉय",
+    "अरुणधती राय",
+    "अरुण्धती राय",
+    "अरुन्धती रॉय",
+    "अरूंधति रॉय",
+    "অরুন্ধতী রায়",
+    "অৰুন্ধতী ৰায়",
+    "ਅਰੁੰਧਤੀ ਰਾਏ",
+    "અરુંધતિ રોય",
+    "ଅରୁନ୍ଧତୀ ରାୟ",
+    "அருந்ததி ராய்",
+    "అరుంధతీ రాయ్",
+    "ಅರುಂಧತಿ ರಾಯ್‌",
+    "അരുന്ധതി റോയ്"
+  ],
+  "bio": "Indian novelist, essayist, and activist. Born in 1961. Known for The God of Small Things.",
+  "bio_license": "CC0-1.0",
+  "born": 1961,
+  "died": null,
+  "nationality": [
+    "India"
+  ],
+  "occupations": [
+    "novelist",
+    "writer",
+    "screenwriter",
+    "essayist"
+  ],
+  "works": [
+    "The God of Small Things"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Arundhati_Roy_W.jpg/500px-Arundhati_Roy_W.jpg",
+    "credit": "Augustus Binu / facebook",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arundhati_Roy_W.jpg"
+  },
+  "wikidata": "Q212801",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Arundhati_Roy",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%B0%E0%A5%81%E0%A4%82%E0%A4%A7%E0%A4%A4%E0%A4%BF_%E0%A4%B0%E0%A4%BE%E0%A4%AF"
+  }
+}

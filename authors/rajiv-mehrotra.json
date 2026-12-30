@@ -1,0 +1,31 @@
+{
+  "id": "rajiv-mehrotra",
+  "name": "Rajiv Mehrotra",
+  "aliases": [
+    "রাজীব মেহরোট্রা"
+  ],
+  "bio": "Indian film director. Born in 1953.",
+  "bio_license": "CC0-1.0",
+  "born": 1953,
+  "died": null,
+  "nationality": [
+    "India"
+  ],
+  "occupations": [
+    "journalist",
+    "biographer",
+    "television producer"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Rajiv_Mehrotra.jpg/500px-Rajiv_Mehrotra.jpg",
+    "credit": "Festival of Faiths",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rajiv_Mehrotra.jpg"
+  },
+  "wikidata": "Q3417997",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Rajiv_Mehrotra"
+  }
+}

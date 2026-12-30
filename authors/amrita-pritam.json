@@ -1,0 +1,50 @@
+{
+  "id": "amrita-pritam",
+  "name": "Amrita Pritam",
+  "aliases": [
+    "Amrit Kaur",
+    "امرتا پریتم",
+    "अमृत कौर",
+    "अमृता प्रितम",
+    "अमृता प्रीतम",
+    "অমৃতা প্রীতম",
+    "অমৃতা প্ৰীতম",
+    "ਅੰਮ੍ਰਿਤਾ ਪ੍ਰੀਤਮ",
+    "અમૃતા પ્રિતમ",
+    "ଅମୃତା ପ୍ରୀତମ",
+    "அம்ரிதா ப்ரீதம்",
+    "అమృతా ప్రీతం",
+    "ಅಮೃತಾ ಪ್ರೀತಮ್",
+    "അമൃതാ പ്രീതം"
+  ],
+  "bio": "Indian novelist, poet, and essayist (in Hindi and Punjabi languages). Born in 1919, died in 2005. Known for Pinjar, Sunehde.",
+  "bio_license": "CC0-1.0",
+  "born": 1919,
+  "died": 2005,
+  "nationality": [
+    "British Raj",
+    "India"
+  ],
+  "occupations": [
+    "politician",
+    "autobiographer",
+    "poet",
+    "writer"
+  ],
+  "works": [
+    "Pinjar",
+    "Sunehde"
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Amrita_Pritam_%281919_%E2%80%93_2005%29_%2C_in_1948.jpg",
+    "credit": "Amarjit Chandan Collection",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Amrita_Pritam_(1919_%E2%80%93_2005)_,_in_1948.jpg"
+  },
+  "wikidata": "Q1705018",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Amrita_Pritam",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%AE%E0%A5%83%E0%A4%A4%E0%A4%BE_%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%A4%E0%A4%AE"
+  }
+}

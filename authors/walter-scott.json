@@ -1,0 +1,60 @@
+{
+  "id": "walter-scott",
+  "name": "Walter Scott",
+  "aliases": [
+    "Great Magician",
+    "Jedediah Cleishbotham",
+    "Laurence Templeton",
+    "Malachi Malagrowther",
+    "Sir Walter Scott",
+    "Sir Walter Scott, 1st Baronet",
+    "Sir Walter Scott, Bart.",
+    "Somnambulus",
+    "The Great Unknown",
+    "Walter Sir Scott",
+    "Walter Skott",
+    "Wizard of the North",
+    "والٹر اسکاٹ",
+    "वाल्टर स्काट",
+    "वॉल्टर स्कॉट",
+    "सर वाल्टर स्कॉट ,वाल्टर स्कॉट सर, पहला बैरोनेट वाल्टर स्कॉट",
+    "ওয়াল্টার স্কট",
+    "ਵਾਲਟਰ ਸਕਾਟ",
+    "வால்டர் ஸ்காட்",
+    "వాల్టర్ స్కాట్",
+    "സർ വാൾട്ടർ സ്കോട്ട്"
+  ],
+  "bio": "Scottish novelist, poet and playwright. Born in 1771, died in 1832. Known for Waverley, Rob Roy, Ivanhoe, Old Mortality, The Lady of the Lake.",
+  "bio_license": "CC0-1.0",
+  "born": 1771,
+  "died": 1832,
+  "nationality": [
+    "Kingdom of Great Britain",
+    "United Kingdom"
+  ],
+  "occupations": [
+    "poet",
+    "playwright",
+    "linguist",
+    "translator"
+  ],
+  "works": [
+    "Waverley",
+    "Rob Roy",
+    "Ivanhoe",
+    "Old Mortality",
+    "The Lady of the Lake"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Sir_Henry_Raeburn_-_Portrait_of_Sir_Walter_Scott.jpg/500px-Sir_Henry_Raeburn_-_Portrait_of_Sir_Walter_Scott.jpg",
+    "credit": "Henry Raeburn",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Sir_Henry_Raeburn_-_Portrait_of_Sir_Walter_Scott.jpg"
+  },
+  "wikidata": "Q79025",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Walter_Scott",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A5%8D%E0%A4%9F%E0%A4%B0_%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%9F"
+  }
+}

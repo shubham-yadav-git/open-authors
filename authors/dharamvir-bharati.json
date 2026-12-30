@@ -1,0 +1,47 @@
+{
+  "id": "dharamvir-bharati",
+  "name": "Dharamvir Bharati",
+  "aliases": [
+    "Dharmavir Bharati",
+    "धर्मवीर भारती",
+    "ধরমবীর ভারতী",
+    "ਧਰਮਵੀਰ ਭਾਰਤੀ",
+    "ધર્મવીર ભારતી",
+    "ଧର୍ମ‌ବୀର ଭାରତୀ",
+    "தரம்வீர் பாரதி",
+    "ధర్మవీర్ భారతీ",
+    "ധരംവീർ"
+  ],
+  "bio": "Indian writer and novelist. Born in 1926, died in 1997. Known for Andha Yug, Suraj Ka Satvan Ghoda, Gunahon Ka Devta.",
+  "bio_license": "CC0-1.0",
+  "born": 1926,
+  "died": 1997,
+  "nationality": [
+    "India",
+    "British Raj",
+    "Dominion of India"
+  ],
+  "occupations": [
+    "poet",
+    "journalist",
+    "novelist",
+    "academic"
+  ],
+  "works": [
+    "Andha Yug",
+    "Suraj Ka Satvan Ghoda",
+    "Gunahon Ka Devta"
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Dharamvir_Bharti_Konkani_Vishwakosh.jpg",
+    "credit": "Multiple Authors Goa University",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dharamvir_Bharti_Konkani_Vishwakosh.jpg"
+  },
+  "wikidata": "Q283267",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Dharamvir_Bharati",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%A7%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%B5%E0%A5%80%E0%A4%B0_%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A5%80"
+  }
+}

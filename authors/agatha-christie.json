@@ -1,0 +1,58 @@
+{
+  "id": "agatha-christie",
+  "name": "Agatha Christie",
+  "aliases": [
+    "Agatha Christie Mallowan",
+    "Agatha Mary Clarissa Christie",
+    "Agatha Mary Clarissa Miller",
+    "Dame Agatha Mary Clarissa Christie",
+    "Lady Mallowan",
+    "Mary Westmacott",
+    "Queen of Crime",
+    "اگاتھا کرسٹی",
+    "अगाथा ख्रिस्ती",
+    "ऍगथा क्रिस्टी",
+    "ऍगथा़ क्रिस्टी",
+    "ऐगथा क्रिस्टी",
+    "আগাথা ক্রিস্টি",
+    "আগাথা ক্ৰিষ্টি",
+    "ਏਗਥਾ ਕਰਿਸਟੀ",
+    "અગાથા ક્રિસ્ટી",
+    "அகதா கிறிஸ்டி",
+    "అగాథా క్రిస్టీ",
+    "ಅಗಾಥಾ ಕ್ರಿಸ್ಟಿ",
+    "അഗതാ ക്രിസ്റ്റി"
+  ],
+  "bio": "English mystery and detective writer. Born in 1890, died in 1976. Known for The Murder of Roger Ackroyd, The Sittaford Mystery, Peril at End House, Lord Edgware Dies, Murder on the Orient Express.",
+  "bio_license": "CC0-1.0",
+  "born": 1890,
+  "died": 1976,
+  "nationality": [
+    "United Kingdom",
+    "United Kingdom of Great Britain and Ireland"
+  ],
+  "occupations": [
+    "writer",
+    "novelist",
+    "crime fiction writer"
+  ],
+  "works": [
+    "The Murder of Roger Ackroyd",
+    "The Sittaford Mystery",
+    "Peril at End House",
+    "Lord Edgware Dies",
+    "Murder on the Orient Express"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Agatha_Christie_in_Nederland_%28detectiveschrijfster%29%2C_bij_aankomst_op_Schiphol_me%2C_Bestanddeelnr_916-8898_%28cropped%29.jpg/500px-Agatha_Christie_in_Nederland_%28detectiveschrijfster%29%2C_bij_aankomst_op_Schiphol_me%2C_Bestanddeelnr_916-8898_%28cropped%29.jpg",
+    "credit": "Joop van Bilsen for Anefo",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Agatha_Christie_in_Nederland_(detectiveschrijfster),_bij_aankomst_op_Schiphol_me,_Bestanddeelnr_916-8898_(cropped).jpg"
+  },
+  "wikidata": "Q35064",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Agatha_Christie",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%97%E0%A4%BE%E0%A4%A5%E0%A4%BE_%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%80"
+  }
+}

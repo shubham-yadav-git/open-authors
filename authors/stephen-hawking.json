@@ -1,0 +1,50 @@
+{
+  "id": "stephen-hawking",
+  "name": "Stephen Hawking",
+  "aliases": [
+    "Stephen William Hawking",
+    "اسٹیفن ہاکنگ",
+    "स्टीफन विलियम हॉकिंग",
+    "स्टीफन हॉकिंग",
+    "ষ্টিফেন হকিং",
+    "স্টিভেন হকিং",
+    "ਸਟੀਵਨ ਹਾਕਿੰਗ",
+    "સ્ટીફન હૉકિંગ",
+    "ଷ୍ଟିଫେନ ହକିଙ୍ଗ",
+    "ஸ்டீபன் ஹோக்கிங்",
+    "స్టీఫెన్ హాకింగ్",
+    "ಸ್ಟೀಫನ್‌ ಹಾಕಿಂಗ್",
+    "സ്റ്റീഫൻ ഹോക്കിങ്"
+  ],
+  "bio": "British theoretical physicist, cosmologist and author. Born in 1942, died in 2018. Known for A Brief History of Time, Black Holes and Baby Universes and Other Essays, The Universe in a Nutshell, On the Shoulders of Giants, God Created the Integers.",
+  "bio_license": "CC0-1.0",
+  "born": 1942,
+  "died": 2018,
+  "nationality": [
+    "United Kingdom"
+  ],
+  "occupations": [
+    "theoretical physicist",
+    "cosmologist",
+    "writer"
+  ],
+  "works": [
+    "A Brief History of Time",
+    "Black Holes and Baby Universes and Other Essays",
+    "The Universe in a Nutshell",
+    "On the Shoulders of Giants",
+    "God Created the Integers"
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Stephen_Hawking.StarChild.jpg",
+    "credit": "NASA",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Stephen_Hawking.StarChild.jpg"
+  },
+  "wikidata": "Q17714",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Stephen_Hawking",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%80%E0%A4%AB%E0%A4%A8_%E0%A4%B9%E0%A5%89%E0%A4%95%E0%A4%BF%E0%A4%82%E0%A4%97"
+  }
+}

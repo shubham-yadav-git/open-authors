@@ -1,0 +1,47 @@
+{
+  "id": "shashi-tharoor",
+  "name": "Shashi Tharoor",
+  "aliases": [
+    "Tharoor Shashi",
+    "ششی تھرور",
+    "शशि थरूर",
+    "शशी तरूर",
+    "শশী থারুর",
+    "শশী থাৰুৰ",
+    "ਸ਼ਸ਼ੀ ਥਰੂਰ",
+    "શશિ થરૂર",
+    "ଶଶି ଥରୂର",
+    "சசி தரூர்",
+    "షషి థరూర్",
+    "ಶಶಿ ತರೂರ್",
+    "ശശി തരൂർ"
+  ],
+  "bio": "Indian politician, diplomat, author. Born in 1956. Known for Why I am a Hindu.",
+  "bio_license": "CC0-1.0",
+  "born": 1956,
+  "died": null,
+  "nationality": [
+    "India"
+  ],
+  "occupations": [
+    "writer",
+    "politician",
+    "diplomat",
+    "jurist"
+  ],
+  "works": [
+    "Why I am a Hindu"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Shashi_Tharoor_2015.jpg/500px-Shashi_Tharoor_2015.jpg",
+    "credit": "Chatham House",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shashi_Tharoor_2015.jpg"
+  },
+  "wikidata": "Q195616",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Shashi_Tharoor",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%B6%E0%A4%B6%E0%A4%BF_%E0%A4%A5%E0%A4%B0%E0%A5%82%E0%A4%B0"
+  }
+}

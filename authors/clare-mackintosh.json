@@ -1,0 +1,35 @@
+{
+  "id": "clare-mackintosh",
+  "name": "Clare Mackintosh",
+  "aliases": [
+    "Clare Elizabeth Mary Mackintosh"
+  ],
+  "bio": "British writer. Born in 1976. Known for I let you go, I see you.",
+  "bio_license": "CC0-1.0",
+  "born": 1976,
+  "died": null,
+  "nationality": [
+    "United Kingdom"
+  ],
+  "occupations": [
+    "novelist",
+    "police officer",
+    "writer",
+    "journalist"
+  ],
+  "works": [
+    "I let you go",
+    "I see you"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Clare_Mackintosh.png/500px-Clare_Mackintosh.png",
+    "credit": "HotNewsRomania",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Clare_Mackintosh.png"
+  },
+  "wikidata": "Q27449955",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Clare_Mackintosh"
+  }
+}

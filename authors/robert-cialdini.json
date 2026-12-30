@@ -1,0 +1,31 @@
+{
+  "id": "robert-cialdini",
+  "name": "Robert Cialdini",
+  "aliases": [
+    "Robert B. Cialdini",
+    "Robert Beno Cialdini"
+  ],
+  "bio": "American psychologist. Born in 1945.",
+  "bio_license": "CC0-1.0",
+  "born": 1945,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "psychologist",
+    "writer"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Robert_Cialdini.jpg/500px-Robert_Cialdini.jpg",
+    "credit": "Viktorbuehler",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Robert_Cialdini.jpg"
+  },
+  "wikidata": "Q1198516",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Robert_Cialdini"
+  }
+}

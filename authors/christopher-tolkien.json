@@ -1,0 +1,30 @@
+{
+  "id": "christopher-tolkien",
+  "name": "Christopher Tolkien",
+  "aliases": [
+    "Christopher John Reuel Tolkien",
+    "Christopher Reuel Tolkien",
+    "کرسٹوفر ٹولکین",
+    "क्रिस्टोफ़र टॉल्किन"
+  ],
+  "bio": "Literary scholar, writer, and editor. Born in 1924, died in 2020.",
+  "bio_license": "CC0-1.0",
+  "born": 1924,
+  "died": 2020,
+  "nationality": [
+    "United Kingdom",
+    "France"
+  ],
+  "occupations": [
+    "writer",
+    "editor",
+    "university teacher",
+    "novelist"
+  ],
+  "works": [],
+  "photo": null,
+  "wikidata": "Q82032",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Christopher_Tolkien"
+  }
+}

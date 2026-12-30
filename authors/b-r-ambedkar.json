@@ -1,0 +1,78 @@
+{
+  "id": "b-r-ambedkar",
+  "name": "B. R. Ambedkar",
+  "aliases": [
+    "Ambedkar",
+    "Babasaheb",
+    "Babasaheb Ambedkar",
+    "Bhimrao Ambedkar",
+    "Bhimrao Ramji Ambedkar",
+    "Bhimrao Ramji Sakpal",
+    "Bhimrao Sakpal",
+    "Bhiva",
+    "Bhiva Ambedkar",
+    "Bhiva Ramji Sakpal",
+    "Dr Ambedkar",
+    "Dr B. R. Ambedkar",
+    "Dr Bhimrao Ramji Ambedkar",
+    "Sakpal",
+    "بھیم راؤ رام جی امبیڈکر",
+    "अंबेडकर",
+    "आंबेडकर",
+    "आम्बेडकर",
+    "डॉ. भीमराव अंबेडकर",
+    "बाबासाहब",
+    "बाबासाहेब",
+    "बाबासाहेब आंबेडकर",
+    "बाबासाहेब आम्बेडकर",
+    "बी. आर. आंबेडकर",
+    "भीमराव अंबेडकर",
+    "भीमराव अम्बेडकर",
+    "भीमराव आंबेडकर",
+    "भीमराव आम्बेडकर",
+    "भीमराव रामजी अंबेडकर",
+    "ভীমরাও রামজি আম্বেদকর",
+    "ভীমৰাও ৰামজী আম্বেদকাৰ",
+    "ਭੀਮ ਰਾਓ ਅੰਬੇਦਕਰ",
+    "બાબાસાહેબ આંબેડકર",
+    "ଭୀମରାଓ ରାମଜୀ ଆମ୍ବେଦକର",
+    "அம்பேத்கர்",
+    "బి.ఆర్. అంబేద్కర్",
+    "ಡಾ. ಬಿ. ಆರ್. ಅಂಬೇಡ್ಕರ್",
+    "ബി.ആർ. അംബേദ്കർ"
+  ],
+  "bio": "Indian jurist, economist, and social reformer. Born in 1891, died in 1956. Known for Annihilation of Caste, Castes in India: Their Mechanism, Genesis and Development, Who Were the Shudras?, The Buddha and His Dhamma, Waiting for a Visa.",
+  "bio_license": "CC0-1.0",
+  "born": 1891,
+  "died": 1956,
+  "nationality": [
+    "British Raj",
+    "India",
+    "Dominion of India"
+  ],
+  "occupations": [
+    "economist",
+    "politician",
+    "constitutionalist",
+    "barrister"
+  ],
+  "works": [
+    "Annihilation of Caste",
+    "Castes in India: Their Mechanism, Genesis and Development",
+    "Who Were the Shudras?",
+    "The Buddha and His Dhamma",
+    "Waiting for a Visa"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Dr._Bhimrao_Ambedkar.jpg/500px-Dr._Bhimrao_Ambedkar.jpg",
+    "credit": "Unknown author Unknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Dr._Bhimrao_Ambedkar.jpg"
+  },
+  "wikidata": "Q231690",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/B._R._Ambedkar",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A5%80%E0%A4%AE%E0%A4%B0%E0%A4%BE%E0%A4%B5_%E0%A4%86%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A5%87%E0%A4%A1%E0%A4%95%E0%A4%B0"
+  }
+}

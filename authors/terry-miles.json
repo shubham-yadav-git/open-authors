@@ -1,0 +1,24 @@
+{
+  "id": "terry-miles",
+  "name": "Terry Miles",
+  "aliases": [],
+  "bio": "Canadian author and director.",
+  "bio_license": "CC0-1.0",
+  "born": null,
+  "died": null,
+  "nationality": [
+    "Canada"
+  ],
+  "occupations": [
+    "film director",
+    "writer",
+    "film producer",
+    "screenwriter"
+  ],
+  "works": [],
+  "photo": null,
+  "wikidata": "Q109861010",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Terry_Miles_%28podcaster%29"
+  }
+}

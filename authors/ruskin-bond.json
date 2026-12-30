@@ -1,0 +1,48 @@
+{
+  "id": "ruskin-bond",
+  "name": "Ruskin Bond",
+  "aliases": [
+    "رسکن بونڈ",
+    "रस्किन बाँड",
+    "रस्किन बांड",
+    "रस्किन बॉण्ड",
+    "রাস্কিন বন্ড",
+    "ৰাস্কিন বণ্ড",
+    "ਰਸਕਿਨ ਬਾਂਡ",
+    "રસ્કિન બૉન્ડ",
+    "ରୁସ୍କିନ ବଣ୍ଡ",
+    "ரஸ்கின் பாண்ட்",
+    "రస్కిన్ బాండ్",
+    "ರಸ್ಕಿನ್ ಬಾಂಡ್",
+    "റസ്ക്കിന്‍ ബോണ്ട്"
+  ],
+  "bio": "Indian writer of British descent. Born in 1934. Known for Our Trees Still Grow in Dehra.",
+  "bio_license": "CC0-1.0",
+  "born": 1934,
+  "died": null,
+  "nationality": [
+    "India",
+    "British Raj",
+    "Dominion of India"
+  ],
+  "occupations": [
+    "writer",
+    "screenwriter",
+    "children's writer"
+  ],
+  "works": [
+    "Our Trees Still Grow in Dehra"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Ruskin_Bond_2.jpg/500px-Ruskin_Bond_2.jpg",
+    "credit": "Vicharam",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ruskin_Bond_2.jpg"
+  },
+  "wikidata": "Q1380092",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Ruskin_Bond",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BF%E0%A4%A8_%E0%A4%AC%E0%A5%89%E0%A4%A3%E0%A5%8D%E0%A4%A1"
+  }
+}

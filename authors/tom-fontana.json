@@ -1,0 +1,29 @@
+{
+  "id": "tom-fontana",
+  "name": "Tom Fontana",
+  "aliases": [],
+  "bio": "American screenwriter. Born in 1951.",
+  "bio_license": "CC0-1.0",
+  "born": 1951,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "film producer",
+    "screenwriter",
+    "television producer"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Tom_Fontana_at_Montclair_Film_Festival.jpg/500px-Tom_Fontana_at_Montclair_Film_Festival.jpg",
+    "credit": "Montclair Film",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tom_Fontana_at_Montclair_Film_Festival.jpg"
+  },
+  "wikidata": "Q2116124",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Tom_Fontana"
+  }
+}

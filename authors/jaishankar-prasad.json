@@ -1,0 +1,51 @@
+{
+  "id": "jaishankar-prasad",
+  "name": "Jaishankar Prasad",
+  "aliases": [
+    "Jaishankar Prasad 'Prasad'",
+    "Prasad",
+    "jayshankar Prasad",
+    "जयशंकर प्रसाद",
+    "जयशंकर प्रसाद 'प्रसाद'",
+    "प्रसाद",
+    "प्रसाद जी",
+    "জয়শংকর প্রসাদ",
+    "জয়শংকৰ প্ৰসাদ",
+    "ਜੈਸ਼ੰਕਰ ਪ੍ਰਸਾਦ",
+    "જયશંકર પ્રસાદ",
+    "ஜெய்சங்கர் பிரசாத்",
+    "జయశంకర్ ప్రసాద్",
+    "ಜಯಶಂಕರ ಪ್ರಸಾದ್"
+  ],
+  "bio": "Indian poet, dramatist, and novelist of modern Hindi literature. Born in 1889, died in 1937. Known for Kamayani, Skandagupta, Chandragupta.",
+  "bio_license": "CC0-1.0",
+  "born": 1889,
+  "died": 1937,
+  "nationality": [
+    "British Raj",
+    "India"
+  ],
+  "occupations": [
+    "poet",
+    "playwright",
+    "novelist",
+    "essayist"
+  ],
+  "works": [
+    "Kamayani",
+    "Skandagupta",
+    "Chandragupta"
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Jayshankar-Prasad-India-Stamp-1991.jpg",
+    "credit": "India Post, Government of India",
+    "license": "GODL-India",
+    "license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+    "source": "https://commons.wikimedia.org/wiki/File:Jayshankar-Prasad-India-Stamp-1991.jpg"
+  },
+  "wikidata": "Q1193180",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Jaishankar_Prasad",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A4%AF%E0%A4%B6%E0%A4%82%E0%A4%95%E0%A4%B0_%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A4%BE%E0%A4%A6"
+  }
+}

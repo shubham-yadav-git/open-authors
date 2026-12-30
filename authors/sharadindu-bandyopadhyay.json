@@ -1,0 +1,34 @@
+{
+  "id": "sharadindu-bandyopadhyay",
+  "name": "Sharadindu Bandyopadhyay",
+  "aliases": [
+    "शरदिंदु बंडोपाध्याय",
+    "शरदिंदु बंद्योपाध्याय",
+    "শরদিন্দু বন্দ্যোপাধ্যায়",
+    "ਸ਼ਰਦਿੰਦੂ ਬੰਡੋਪਾਧਿਆਏ",
+    "ଶରଦିନ୍ଦୁ ବନ୍ଦୋପାଧ୍ୟାୟ",
+    "ശരദിന്ദു ബന്ദോപാധ്യായ്"
+  ],
+  "bio": "Writer, children's writer, screenwriter. Born in 1899, died in 1970. Known for Byomkesh Bakshi.",
+  "bio_license": "CC0-1.0",
+  "born": 1899,
+  "died": 1970,
+  "nationality": [
+    "India",
+    "British Raj",
+    "Dominion of India"
+  ],
+  "occupations": [
+    "writer",
+    "children's writer",
+    "screenwriter"
+  ],
+  "works": [
+    "Byomkesh Bakshi"
+  ],
+  "photo": null,
+  "wikidata": "Q117737",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Sharadindu_Bandyopadhyay"
+  }
+}

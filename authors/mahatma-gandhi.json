@@ -1,0 +1,65 @@
+{
+  "id": "mahatma-gandhi",
+  "name": "Mahatma Gandhi",
+  "aliases": [
+    "Bapu",
+    "Bapuji",
+    "Father of the Nation",
+    "Gandhi",
+    "Gandhiji",
+    "M K Gandhi",
+    "M. K. Gandhi",
+    "MK Gandhi",
+    "Mahatma Mohandas Karamchand Gandhi",
+    "Mohandas Gandhi",
+    "Mohandas K Gandhi",
+    "Mohandas K. Gandhi",
+    "Mohandas Karamchand Gandhi",
+    "موہن داس گاندھی",
+    "गांधी",
+    "गांधीजी",
+    "बापू",
+    "भारत के राष्ट्रपिता",
+    "महात्मा गांधी",
+    "मोहनदास करमचंद गांधी",
+    "मोहनदास गांधी",
+    "মোহনদাস করমচাঁদ গান্ধী",
+    "মোহনদাস কৰমচান্দ গান্ধী",
+    "ਮੋਹਨਦਾਸ ਕਰਮਚੰਦ ਗਾਂਧੀ",
+    "મહાત્મા ગાંધી",
+    "ମୋହନଦାସ କରମଚାନ୍ଦ ଗାନ୍ଧୀ",
+    "மோகன்தாசு கரம்சந்த் காந்தி",
+    "మోహన్ దాస్ కరంచంద్ గాంధీ",
+    "ಮಹಾತ್ಮ ಗಾಂಧಿ",
+    "മഹാത്മാ ഗാന്ധി"
+  ],
+  "bio": "Leader of the Indian independence movement. Born in 1869, died in 1948. Known for his autobiography, The Story of My Experiments with Truth.",
+  "bio_license": "CC0-1.0",
+  "born": 1869,
+  "died": 1948,
+  "nationality": [
+    "India"
+  ],
+  "occupations": [
+    "politician",
+    "barrister",
+    "political writer",
+    "journalist"
+  ],
+  "works": [
+    "satyagraha"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Mahatma-Gandhi%2C_studio%2C_1931.jpg/500px-Mahatma-Gandhi%2C_studio%2C_1931.jpg",
+    "credit": "Elliott & Fry",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg"
+  },
+  "wikidata": "Q1001",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%AE%E0%A4%BE_%E0%A4%97%E0%A4%BE%E0%A4%82%E0%A4%A7%E0%A5%80"
+  },
+  "edited": true
+}

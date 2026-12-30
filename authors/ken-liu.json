@@ -1,0 +1,39 @@
+{
+  "id": "ken-liu",
+  "name": "Ken Liu",
+  "aliases": [
+    "Liu Yukun",
+    "کین لیو",
+    "കെൻ ലിയു"
+  ],
+  "bio": "Chinese-American writer. Born in 1976. Known for The Paper Menagerie, The Paper Menagerie and Other Stories, The Wall of Storms.",
+  "bio_license": "CC0-1.0",
+  "born": 1976,
+  "died": null,
+  "nationality": [
+    "People's Republic of China",
+    "United States"
+  ],
+  "occupations": [
+    "linguist",
+    "poet",
+    "translator",
+    "writer"
+  ],
+  "works": [
+    "The Paper Menagerie",
+    "The Paper Menagerie and Other Stories",
+    "The Wall of Storms"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Ken_Liu_2016.jpg/500px-Ken_Liu_2016.jpg",
+    "credit": "Larry D. Moore",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ken_Liu_2016.jpg"
+  },
+  "wikidata": "Q151720",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Ken_Liu"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "paul-jarrico",
+  "name": "Paul Jarrico",
+  "aliases": [],
+  "bio": "American screenwriter and film producer. Born in 1915, died in 1997.",
+  "bio_license": "CC0-1.0",
+  "born": 1915,
+  "died": 1997,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "screenwriter",
+    "film producer",
+    "writer"
+  ],
+  "works": [],
+  "photo": null,
+  "wikidata": "Q2060413",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Paul_Jarrico"
+  },
+  "edited": true
+}

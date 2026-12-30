@@ -1,0 +1,26 @@
+{
+  "id": "madeline-martin",
+  "name": "Madeline Martin",
+  "aliases": [],
+  "bio": "American writer. Born in 1980.",
+  "bio_license": "CC0-1.0",
+  "born": 1980,
+  "died": null,
+  "nationality": [],
+  "occupations": [
+    "writer",
+    "entrepreneur"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Madeline_martin_1050927.jpg/500px-Madeline_martin_1050927.jpg",
+    "credit": "Yanmega2",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Madeline_martin_1050927.jpg"
+  },
+  "wikidata": "Q120613519",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Madeline_Martin"
+  }
+}

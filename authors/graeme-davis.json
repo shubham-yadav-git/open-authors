@@ -1,0 +1,30 @@
+{
+  "id": "graeme-davis",
+  "name": "Graeme Davis",
+  "aliases": [],
+  "bio": "British writer and role-playing game designer. Born in 1958.",
+  "bio_license": "CC0-1.0",
+  "born": 1958,
+  "died": null,
+  "nationality": [
+    "United Kingdom"
+  ],
+  "occupations": [
+    "writer",
+    "role-playing game designer",
+    "board game designer",
+    "author"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Graeme_Davis_at_Gen_Con_2019.jpg/500px-Graeme_Davis_at_Gen_Con_2019.jpg",
+    "credit": "Really Dicey",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Graeme_Davis_at_Gen_Con_2019.jpg"
+  },
+  "wikidata": "Q5592244",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Graeme_Davis_%28game_designer%29"
+  }
+}

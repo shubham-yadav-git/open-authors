@@ -1,0 +1,29 @@
+{
+  "id": "emily-andras",
+  "name": "Emily Andras",
+  "aliases": [],
+  "bio": "Canadian television producer and writer.",
+  "bio_license": "CC0-1.0",
+  "born": null,
+  "died": null,
+  "nationality": [
+    "Canada"
+  ],
+  "occupations": [
+    "television producer",
+    "screenwriter",
+    "showrunner"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Emily_Andras_Dragon_Con_September_5_2026_0736.JPG/500px-Emily_Andras_Dragon_Con_September_5_2026_0736.JPG",
+    "credit": "John Manard",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Emily_Andras_Dragon_Con_September_5_2026_0736.JPG"
+  },
+  "wikidata": "Q36765329",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Emily_Andras"
+  }
+}

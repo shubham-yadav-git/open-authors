@@ -1,0 +1,29 @@
+{
+  "id": "travis-beacham",
+  "name": "Travis Beacham",
+  "aliases": [],
+  "bio": "Screenwriter, executive producer, television producer. Born in 1980.",
+  "bio_license": "CC0-1.0",
+  "born": 1980,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "screenwriter",
+    "executive producer",
+    "television producer"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Travis_Beacham_at_SDCC_2011_%285966843603%29_%28cropped%29.jpg/500px-Travis_Beacham_at_SDCC_2011_%285966843603%29_%28cropped%29.jpg",
+    "credit": "Count3D from Vancouver, Canada",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Travis_Beacham_at_SDCC_2011_(5966843603)_(cropped).jpg"
+  },
+  "wikidata": "Q3998031",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Travis_Beacham"
+  }
+}

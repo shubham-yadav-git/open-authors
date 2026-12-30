@@ -1,0 +1,44 @@
+{
+  "id": "yuval-noah-harari",
+  "name": "Yuval Noah Harari",
+  "aliases": [
+    "Yuval N. Harari",
+    "یووال نوح ہراری",
+    "युवाल नोआ हरारी",
+    "युव्हाल नोआ हरारी",
+    "ইউভাল নোয়াহ হারারি",
+    "য়ুভাল নোৱাহ হাৰাৰী",
+    "யூவால் நுவா அராரி",
+    "യുവാൽ നോഅ ഹരാരി"
+  ],
+  "bio": "Israeli historian and author of popular science bestsellers. Born in 1976. Known for Sapiens: A Brief History of Humankind, Homo Deus: A Brief History of Tomorrow, 21 Lessons for the 21st Century.",
+  "bio_license": "CC0-1.0",
+  "born": 1976,
+  "died": null,
+  "nationality": [
+    "Israel"
+  ],
+  "occupations": [
+    "medievalist",
+    "popular science author",
+    "military historian",
+    "philosopher"
+  ],
+  "works": [
+    "Sapiens: A Brief History of Humankind",
+    "Homo Deus: A Brief History of Tomorrow",
+    "21 Lessons for the 21st Century"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/MKr364751_Yuval_Noah_Harari_%28Frankfurter_Buchmesse_2024%29.jpg/500px-MKr364751_Yuval_Noah_Harari_%28Frankfurter_Buchmesse_2024%29.jpg",
+    "credit": "Martin Kraft",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:MKr364751_Yuval_Noah_Harari_(Frankfurter_Buchmesse_2024).jpg"
+  },
+  "wikidata": "Q2484404",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Yuval_Noah_Harari",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%AF%E0%A5%81%E0%A4%B5%E0%A4%BE%E0%A4%B2_%E0%A4%A8%E0%A5%8B%E0%A4%86_%E0%A4%B9%E0%A4%B0%E0%A4%BE%E0%A4%B0%E0%A5%80"
+  }
+}

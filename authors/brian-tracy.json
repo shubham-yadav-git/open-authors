@@ -1,0 +1,34 @@
+{
+  "id": "brian-tracy",
+  "name": "Brian Tracy",
+  "aliases": [
+    "ব্রায়ান ট্রেসি",
+    "ਬ੍ਰਾਇਨ ਟਰੇਸੀ"
+  ],
+  "bio": "American motivational speaker and writer. Born in 1944.",
+  "bio_license": "CC0-1.0",
+  "born": 1944,
+  "died": null,
+  "nationality": [
+    "Canada"
+  ],
+  "occupations": [
+    "motivational speaker",
+    "writer",
+    "consultant",
+    "author"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Brian_Tracy_%284005302419%29_%28cropped%29.jpg",
+    "credit": "Daniel Wikberg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Brian_Tracy_(4005302419)_(cropped).jpg"
+  },
+  "wikidata": "Q582473",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Brian_Tracy"
+  },
+  "edited": true
+}

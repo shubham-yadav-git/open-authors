@@ -1,0 +1,28 @@
+{
+  "id": "karin-slaughter",
+  "name": "Karin Slaughter",
+  "aliases": [],
+  "bio": "American crime writer. Born in 1971.",
+  "bio_license": "CC0-1.0",
+  "born": 1971,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "writer",
+    "novelist"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Karin_Slaughter_National_Book_Festival_2026.jpg/500px-Karin_Slaughter_National_Book_Festival_2026.jpg",
+    "credit": "Rh723",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Karin_Slaughter_National_Book_Festival_2026.jpg"
+  },
+  "wikidata": "Q448425",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Karin_Slaughter"
+  }
+}

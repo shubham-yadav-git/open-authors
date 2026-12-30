@@ -1,0 +1,50 @@
+{
+  "id": "saadat-hasan-manto",
+  "name": "Saadat Hasan Manto",
+  "aliases": [
+    "Manto",
+    "سعادت حسن منٹو",
+    "मंटो",
+    "सआदत हसन मंटो",
+    "ছাদত হাছান মাণ্টো",
+    "সাদত হাসান মান্টো",
+    "ਸਆਦਤ ਹਸਨ ਮੰਟੋ",
+    "સઆદત હસન મન્ટો",
+    "ସଆଦତ ହସନ ମଣ୍ଟୋ",
+    "சாதத் ஹசன் மண்ட்டோ",
+    "సాదత్ హసన్ మంటో",
+    "ಸಾದತ್ ಹಸನ್ ಮಂಟೊ",
+    "സാദത് ഹസൻ മൻതോ"
+  ],
+  "bio": "Indo-Pakistani novelist, playwright and writer. Born in 1912, died in 1955. Known for Toba Tek Singh, Thanda Gosht.",
+  "bio_license": "CC0-1.0",
+  "born": 1912,
+  "died": 1955,
+  "nationality": [
+    "British Raj",
+    "India",
+    "Pakistan"
+  ],
+  "occupations": [
+    "screenwriter",
+    "journalist",
+    "translator",
+    "writer"
+  ],
+  "works": [
+    "Toba Tek Singh",
+    "Thanda Gosht"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Saadat_Hasan_Manto.jpg/500px-Saadat_Hasan_Manto.jpg",
+    "credit": "Unknown author Unknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Saadat_Hasan_Manto.jpg"
+  },
+  "wikidata": "Q156501",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Saadat_Hasan_Manto",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A4%86%E0%A4%A6%E0%A4%A4_%E0%A4%B9%E0%A4%B8%E0%A4%A8_%E0%A4%AE%E0%A4%82%E0%A4%9F%E0%A5%8B"
+  }
+}

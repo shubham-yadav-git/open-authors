@@ -1,0 +1,45 @@
+{
+  "id": "orson-scott-card",
+  "name": "Orson Scott Card",
+  "aliases": [
+    "Brian Green",
+    "Byron S. Walley",
+    "Byron Walley",
+    "Dinah Kirkham",
+    "Frederick Bliss",
+    "Noam D. Pellume",
+    "P. Q. Gump",
+    "P.Q. Gump",
+    "Scott Richards",
+    "اورسن سکاٹ کارڈ"
+  ],
+  "bio": "American science fiction novelist. Born in 1951. Known for Ender's Saga, The Tales of Alvin Maker, Homecoming Saga.",
+  "bio_license": "CC0-1.0",
+  "born": 1951,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "writer",
+    "novelist",
+    "science fiction writer",
+    "children's writer"
+  ],
+  "works": [
+    "Ender's Saga",
+    "The Tales of Alvin Maker",
+    "Homecoming Saga"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Orson_Scott_Card_at_BYU_Symposium_20080216_closeup.jpg/500px-Orson_Scott_Card_at_BYU_Symposium_20080216_closeup.jpg",
+    "credit": "Nihonjoe",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Orson_Scott_Card_at_BYU_Symposium_20080216_closeup.jpg"
+  },
+  "wikidata": "Q217110",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Orson_Scott_Card"
+  }
+}

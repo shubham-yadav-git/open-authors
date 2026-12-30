@@ -1,0 +1,30 @@
+{
+  "id": "don-winslow",
+  "name": "Don Winslow",
+  "aliases": [],
+  "bio": "American writer. Born in 1953.",
+  "bio_license": "CC0-1.0",
+  "born": 1953,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "screenwriter",
+    "novelist",
+    "writer",
+    "actor"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Don_Winslow_Leipziger_Buchmesse_2016.JPG/500px-Don_Winslow_Leipziger_Buchmesse_2016.JPG",
+    "credit": "Heike Huslage-Koch",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Don_Winslow_Leipziger_Buchmesse_2016.JPG"
+  },
+  "wikidata": "Q908571",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Don_Winslow"
+  }
+}

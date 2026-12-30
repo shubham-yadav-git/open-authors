@@ -1,0 +1,27 @@
+{
+  "id": "saara-el-arifi",
+  "name": "Saara El-Arifi",
+  "aliases": [],
+  "bio": "Writer. Born in 1990.",
+  "bio_license": "CC0-1.0",
+  "born": 1990,
+  "died": null,
+  "nationality": [
+    "United Kingdom"
+  ],
+  "occupations": [
+    "writer"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Saara_el_arifi_2023_3.jpg/500px-Saara_el_arifi_2023_3.jpg",
+    "credit": "The British Library",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Saara_el_arifi_2023_3.jpg"
+  },
+  "wikidata": "Q112787216",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Saara_El-Arifi"
+  }
+}

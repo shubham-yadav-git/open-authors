@@ -1,0 +1,56 @@
+{
+  "id": "a-p-j-abdul-kalam",
+  "name": "A. P. J. Abdul Kalam",
+  "aliases": [
+    "A P J Abdul Kalam",
+    "A.P.J Abdul Kalam",
+    "APJ",
+    "APJ Abdul Kalam",
+    "Abdul Kalam",
+    "Abul Pakiz Jainulabdeen Abdul Kalam",
+    "Avul Pakir Jainulabdeen Abdul Kalam",
+    "Dr APJ Abdul Kalam",
+    "Kalam",
+    "عبد الکلام",
+    "अब्दुल कलाम",
+    "अवुल पकिर ज़ैनुलाबिदीन अब्दुल कलाम",
+    "ए पी जे अब्दुल कलाम",
+    "ए.पी.जे. अब्दुल कलाम",
+    "ऐ पि जे अब्दुल कलाम",
+    "এ. পি. জে. আবদুল কালাম",
+    "এ. পি. জে. আব্দুল কালাম",
+    "ਏ. ਪੀ. ਜੇ. ਅਬਦੁਲ ਕਲਾਮ",
+    "અબ્દુલ કલામ",
+    "ଏ.ପି.ଜେ. ଅବଦୁଲ କଲାମ",
+    "ஆ. ப. ஜெ. அப்துல் கலாம்",
+    "ఏ.పి.జె. అబ్దుల్ కలామ్",
+    "ಅಬ್ದುಲ್ ಕಲಾಮ್",
+    "എ.പി.ജെ. അബ്ദുൽ കലാം"
+  ],
+  "bio": "Indian scientist, president and statesman. Born in 1931, died in 2015. Known for Wings of Fire.",
+  "bio_license": "CC0-1.0",
+  "born": 1931,
+  "died": 2015,
+  "nationality": [
+    "India",
+    "Dominion of India"
+  ],
+  "occupations": [
+    "politician"
+  ],
+  "works": [
+    "Wings of Fire"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/A._P._J._Abdul_Kalam.jpg/500px-A._P._J._Abdul_Kalam.jpg",
+    "credit": "Government of India",
+    "license": "GODL-India",
+    "license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+    "source": "https://commons.wikimedia.org/wiki/File:A._P._J._Abdul_Kalam.jpg"
+  },
+  "wikidata": "Q9513",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/A._P._J._Abdul_Kalam",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%8F%E0%A5%B0_%E0%A4%AA%E0%A5%80%E0%A5%B0_%E0%A4%9C%E0%A5%87%E0%A5%B0_%E0%A4%85%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A5%81%E0%A4%B2_%E0%A4%95%E0%A4%B2%E0%A4%BE%E0%A4%AE"
+  }
+}

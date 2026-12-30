@@ -1,0 +1,43 @@
+{
+  "id": "jerome-k-jerome",
+  "name": "Jerome K. Jerome",
+  "aliases": [
+    "Jerome Klapka Jerome",
+    "Jerome Klapta Jerome",
+    "जेरोम के. जेरोम",
+    "ਜੇਰੋਮ ਕੇ. ਜੇਰੋਮ",
+    "செரோம் கே. செரோம்",
+    "జెరోమ్ కె. జెరోమ్",
+    "ಜೆರೋಮ್ ಕ್ಲಾಪ್ಕ ಜೊರೋಮ್",
+    "ജെറോം കെ. ജെറോം"
+  ],
+  "bio": "English humorist. Born in 1859, died in 1927. Known for Three Men in a Boat, Three Men on the Bummel.",
+  "bio_license": "CC0-1.0",
+  "born": 1859,
+  "died": 1927,
+  "nationality": [
+    "United Kingdom of Great Britain and Ireland"
+  ],
+  "occupations": [
+    "writer",
+    "journalist",
+    "humorist",
+    "playwright"
+  ],
+  "works": [
+    "Three Men in a Boat",
+    "Three Men on the Bummel"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Jerome_K._Jerome_02.jpg/500px-Jerome_K._Jerome_02.jpg",
+    "credit": "George Grantham Bain Collection (Library of Congress)",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Jerome_K._Jerome_02.jpg"
+  },
+  "wikidata": "Q218698",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Jerome_K._Jerome",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A5%87%E0%A4%B0%E0%A5%8B%E0%A4%AE_%E0%A4%95%E0%A5%87._%E0%A4%9C%E0%A5%87%E0%A4%B0%E0%A5%8B%E0%A4%AE"
+  }
+}

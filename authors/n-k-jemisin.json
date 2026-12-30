@@ -1,0 +1,36 @@
+{
+  "id": "n-k-jemisin",
+  "name": "N. K. Jemisin",
+  "aliases": [
+    "Nora K. Jemisin",
+    "Nora Keita Jemisin"
+  ],
+  "bio": "American science fiction and fantasy writer. Born in 1972. Known for The Inheritance Trilogy, The Broken Earth.",
+  "bio_license": "CC0-1.0",
+  "born": 1972,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "novelist",
+    "science fiction writer",
+    "writer",
+    "therapist"
+  ],
+  "works": [
+    "The Inheritance Trilogy",
+    "The Broken Earth"
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/N._K._Jemisin.jpg",
+    "credit": "Laura Hanifin",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:N._K._Jemisin.jpg"
+  },
+  "wikidata": "Q2427544",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/N._K._Jemisin"
+  }
+}

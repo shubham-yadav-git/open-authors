@@ -1,0 +1,22 @@
+{
+  "id": "jason-fried",
+  "name": "Jason Fried",
+  "aliases": [],
+  "bio": "Software entrepreneur. Born in 1974. Known for ReWork.",
+  "bio_license": "CC0-1.0",
+  "born": 1974,
+  "died": null,
+  "nationality": [],
+  "occupations": [
+    "writer",
+    "entrepreneur"
+  ],
+  "works": [
+    "ReWork"
+  ],
+  "photo": null,
+  "wikidata": "Q23795888",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Jason_Fried"
+  }
+}

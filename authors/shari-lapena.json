@@ -1,0 +1,30 @@
+{
+  "id": "shari-lapena",
+  "name": "Shari Lapena",
+  "aliases": [],
+  "bio": "Canadian novelist. Born in 1960.",
+  "bio_license": "CC0-1.0",
+  "born": 1960,
+  "died": null,
+  "nationality": [
+    "Canada"
+  ],
+  "occupations": [
+    "novelist",
+    "writer",
+    "lawyer",
+    "English teacher"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Shari_Lapena_%28born_1960%29_in_the_video_%27Shari_Lapena_-_Une_jeune_fille_sans_histoires%27.png",
+    "credit": "librairie mollat",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shari_Lapena_(born_1960)_in_the_video_%27Shari_Lapena_-_Une_jeune_fille_sans_histoires%27.png"
+  },
+  "wikidata": "Q42307278",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Shari_Lapena"
+  }
+}

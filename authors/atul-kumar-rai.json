@@ -1,0 +1,32 @@
+{
+  "id": "atul-kumar-rai",
+  "name": "Atul Kumar Rai",
+  "aliases": [
+    "अतुल कुमार राय",
+    "ଅତୁଳ କୁମାର ରାୟ"
+  ],
+  "bio": "Indian novelist and screenwriter. Born in 1992.",
+  "bio_license": "CC0-1.0",
+  "born": 1992,
+  "died": null,
+  "nationality": [
+    "India"
+  ],
+  "occupations": [
+    "novelist",
+    "screenwriter"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Atul_at_Sahitya_Academy_Yuva_Puraskar_2023.jpg",
+    "credit": "Desiwriter11",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Atul_at_Sahitya_Academy_Yuva_Puraskar_2023.jpg"
+  },
+  "wikidata": "Q124711119",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Atul_Kumar_Rai",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%A4%E0%A5%81%E0%A4%B2_%E0%A4%95%E0%A5%81%E0%A4%AE%E0%A4%BE%E0%A4%B0_%E0%A4%B0%E0%A4%BE%E0%A4%AF"
+  }
+}

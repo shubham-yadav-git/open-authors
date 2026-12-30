@@ -1,0 +1,35 @@
+{
+  "id": "robert-cecil-martin",
+  "name": "Robert Cecil Martin",
+  "aliases": [
+    "Robert C. Martin",
+    "Robert Martin",
+    "Uncle Bob",
+    "रॉबर्ट सेसिल मार्टिन"
+  ],
+  "bio": "American software consultant. Born in 1952.",
+  "bio_license": "CC0-1.0",
+  "born": 1952,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "engineer",
+    "writer",
+    "computer scientist",
+    "software developer"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Robert_C._Martin_surrounded_by_computers.jpg/500px-Robert_C._Martin_surrounded_by_computers.jpg",
+    "credit": "Angelacleancoder",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Robert_C._Martin_surrounded_by_computers.jpg"
+  },
+  "wikidata": "Q93010",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Robert_C._Martin"
+  }
+}

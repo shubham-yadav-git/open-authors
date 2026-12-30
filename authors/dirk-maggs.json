@@ -1,0 +1,31 @@
+{
+  "id": "dirk-maggs",
+  "name": "Dirk Maggs",
+  "aliases": [
+    "David George Dirk Maggs"
+  ],
+  "bio": "British writer and director. Born in 1955.",
+  "bio_license": "CC0-1.0",
+  "born": 1955,
+  "died": null,
+  "nationality": [
+    "United Kingdom"
+  ],
+  "occupations": [
+    "radio producer",
+    "writer",
+    "director of radio drama"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Dirk_Maggs_2012_%28cropped%29.jpg/500px-Dirk_Maggs_2012_%28cropped%29.jpg",
+    "credit": "Comedycrank",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dirk_Maggs_2012_(cropped).jpg"
+  },
+  "wikidata": "Q5280844",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Dirk_Maggs"
+  }
+}

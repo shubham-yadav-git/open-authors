@@ -1,0 +1,31 @@
+{
+  "id": "leslie-s-klinger",
+  "name": "Leslie S. Klinger",
+  "aliases": [],
+  "bio": "American Sherlock Holmes scholar. Born in 1946. Known for The New Annotated Sherlock Holmes.",
+  "bio_license": "CC0-1.0",
+  "born": 1946,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "writer",
+    "jurist",
+    "author"
+  ],
+  "works": [
+    "The New Annotated Sherlock Holmes"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Leslie_S._Klinger_at_Necronomicon_PVD_2019.jpg/500px-Leslie_S._Klinger_at_Necronomicon_PVD_2019.jpg",
+    "credit": "Akuchling",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Leslie_S._Klinger_at_Necronomicon_PVD_2019.jpg"
+  },
+  "wikidata": "Q6531114",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Leslie_S._Klinger"
+  }
+}

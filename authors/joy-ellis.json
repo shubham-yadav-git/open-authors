@@ -1,0 +1,22 @@
+{
+  "id": "joy-ellis",
+  "name": "Joy Ellis",
+  "aliases": [],
+  "bio": "British writer. Born in 1947.",
+  "bio_license": "CC0-1.0",
+  "born": 1947,
+  "died": null,
+  "nationality": [],
+  "occupations": [
+    "writer",
+    "composer",
+    "singer",
+    "jazz musician"
+  ],
+  "works": [],
+  "photo": null,
+  "wikidata": "Q68585725",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Joy_Ellis"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "mike-lupica",
+  "name": "Mike Lupica",
+  "aliases": [],
+  "bio": "American sportswriter, children's writer. Born in 1952.",
+  "bio_license": "CC0-1.0",
+  "born": 1952,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "children's writer",
+    "sports journalist",
+    "writer",
+    "columnist"
+  ],
+  "works": [],
+  "photo": null,
+  "wikidata": "Q6847725",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Mike_Lupica"
+  }
+}

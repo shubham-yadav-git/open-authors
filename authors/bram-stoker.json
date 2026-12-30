@@ -1,0 +1,47 @@
+{
+  "id": "bram-stoker",
+  "name": "Bram Stoker",
+  "aliases": [
+    "Abraham \"Bram\" Stoker",
+    "Abraham Stoker",
+    "برام اسٹوکر",
+    "ब्राम स्टोकर",
+    "ब्राहम स्टोकर",
+    "ব্রাম স্টোকার",
+    "ব্ৰাম ষ্টোকাৰ",
+    "ബ്രാം സ്റ്റോക്കർ"
+  ],
+  "bio": "Irish novelist and short story writer. Born in 1847, died in 1912. Known for Dracula, Under the Sunset, The Snake's Pass, The Watter's Mou', The Shoulder of Shasta.",
+  "bio_license": "CC0-1.0",
+  "born": 1847,
+  "died": 1912,
+  "nationality": [
+    "United Kingdom of Great Britain and Ireland",
+    "Republic of Ireland"
+  ],
+  "occupations": [
+    "writer",
+    "journalist",
+    "novelist",
+    "theatre critic"
+  ],
+  "works": [
+    "Dracula",
+    "Under the Sunset",
+    "The Snake's Pass",
+    "The Watter's Mou'",
+    "The Shoulder of Shasta"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Bram_Stoker_1906.jpg/500px-Bram_Stoker_1906.jpg",
+    "credit": "unidentified photographer",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Bram_Stoker_1906.jpg"
+  },
+  "wikidata": "Q36184",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Bram_Stoker",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%AE_%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8B%E0%A4%95%E0%A4%B0"
+  }
+}

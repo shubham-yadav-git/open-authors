@@ -1,0 +1,37 @@
+{
+  "id": "ben-mckenzie",
+  "name": "Ben McKenzie",
+  "aliases": [
+    "Ben Mckenzie",
+    "Ben mckenzie",
+    "Benjamin McKenzie",
+    "Benjamin McKenzie Schenkkan",
+    "Benjamin Mckenzie",
+    "بین میکنزی"
+  ],
+  "bio": "American actor. Born in 1978.",
+  "bio_license": "CC0-1.0",
+  "born": 1978,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "actor",
+    "television actor",
+    "film producer",
+    "film actor"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Ben_McKenzie_-_Everyone_Is_Lying_to_You_for_Money.jpg/500px-Ben_McKenzie_-_Everyone_Is_Lying_to_You_for_Money.jpg",
+    "credit": "Kevin Paul",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ben_McKenzie_-_Everyone_Is_Lying_to_You_for_Money.jpg"
+  },
+  "wikidata": "Q314569",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Ben_McKenzie"
+  }
+}

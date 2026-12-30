@@ -1,0 +1,39 @@
+{
+  "id": "lee-child",
+  "name": "Lee Child",
+  "aliases": [
+    "James D. \"Jim\" Grant",
+    "Jim Grant"
+  ],
+  "bio": "British thriller writer. Born in 1954. Known for Killing Floor, Die Trying, Tripwire, Echo Burning, The Enemy.",
+  "bio_license": "CC0-1.0",
+  "born": 1954,
+  "died": null,
+  "nationality": [
+    "United Kingdom"
+  ],
+  "occupations": [
+    "writer",
+    "novelist",
+    "author",
+    "screenwriter"
+  ],
+  "works": [
+    "Killing Floor",
+    "Die Trying",
+    "Tripwire",
+    "Echo Burning",
+    "The Enemy"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Lee_Child%2C_Bouchercon_2010.jpg/500px-Lee_Child%2C_Bouchercon_2010.jpg",
+    "credit": "Mark Coggins at Flickr",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lee_Child,_Bouchercon_2010.jpg"
+  },
+  "wikidata": "Q333719",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Lee_Child"
+  }
+}

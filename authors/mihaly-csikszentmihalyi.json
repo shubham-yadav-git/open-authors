@@ -1,0 +1,33 @@
+{
+  "id": "mihaly-csikszentmihalyi",
+  "name": "Mihaly Csikszentmihalyi",
+  "aliases": [
+    "Mihaly Robert Csikszentmihalyi",
+    "মিহাই চিকসেন্তমিহাই"
+  ],
+  "bio": "Hungarian-American psychologist. Born in 1934, died in 2021.",
+  "bio_license": "CC0-1.0",
+  "born": 1934,
+  "died": 2021,
+  "nationality": [
+    "Hungary",
+    "United States"
+  ],
+  "occupations": [
+    "psychologist",
+    "university teacher",
+    "philosopher"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Mihaly_Csikszentmihalyi.jpg/500px-Mihaly_Csikszentmihalyi.jpg",
+    "credit": "Ehirsh",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Mihaly_Csikszentmihalyi.jpg"
+  },
+  "wikidata": "Q316147",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Mihaly_Csikszentmihalyi"
+  }
+}

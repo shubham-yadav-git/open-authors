@@ -1,0 +1,33 @@
+{
+  "id": "maulik-pancholy",
+  "name": "Maulik Pancholy",
+  "aliases": [
+    "Maulik Navin Pancholy",
+    "مولک پنچولی"
+  ],
+  "bio": "Indian American actor, author, activist, and speaker. Born in 1974.",
+  "bio_license": "CC0-1.0",
+  "born": 1974,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "television actor",
+    "film actor",
+    "actor",
+    "voice actor"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/MaulikPancholy-byPhilipRomano.jpg/500px-MaulikPancholy-byPhilipRomano.jpg",
+    "credit": "PhilipRomanoPhoto",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:MaulikPancholy-byPhilipRomano.jpg"
+  },
+  "wikidata": "Q1338610",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Maulik_Pancholy"
+  }
+}

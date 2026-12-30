@@ -1,0 +1,48 @@
+{
+  "id": "dale-carnegie",
+  "name": "Dale Carnegie",
+  "aliases": [
+    "Dale Breckenridge Carnegie",
+    "Dale Carnagey",
+    "Dale Harbison Carnagey",
+    "Dale Harbison Carnegie",
+    "ڈیل کارنیگی",
+    "डेल कार्नेगी",
+    "ডেল কার্নেগি",
+    "ডেল কাৰ্নেগী",
+    "ਡੇਲ ਕਾਰਨੇਗੀ",
+    "டேல் கார்னெகி",
+    "డేల్ కార్నెగీ",
+    "ഡെയിൽ കാർനിഗെ"
+  ],
+  "bio": "American writer and lecturer. Born in 1888, died in 1955. Known for How to Win Friends and Influence People, How to Stop Worrying and Start Living, Public Speaking and Influencing Men in Business.",
+  "bio_license": "CC0-1.0",
+  "born": 1888,
+  "died": 1955,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "writer",
+    "motivational speaker",
+    "teacher",
+    "biographer"
+  ],
+  "works": [
+    "How to Win Friends and Influence People",
+    "How to Stop Worrying and Start Living",
+    "Public Speaking and Influencing Men in Business"
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Dale_Carnegie_%281937%29.jpg",
+    "credit": "Unknown author Unknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Dale_Carnegie_(1937).jpg"
+  },
+  "wikidata": "Q230762",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Dale_Carnegie",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%A1%E0%A5%87%E0%A4%B2_%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A8%E0%A5%87%E0%A4%97%E0%A5%80"
+  }
+}

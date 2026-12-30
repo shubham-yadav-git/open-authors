@@ -1,0 +1,35 @@
+{
+  "id": "francesc-miralles",
+  "name": "Francesc Miralles",
+  "aliases": [
+    "Francesc Miralles Contijoch"
+  ],
+  "bio": "Catalan author. Born in 1968. Known for Ikigai: The Japanese secret to a long and happy life, Love in Lowercase.",
+  "bio_license": "CC0-1.0",
+  "born": 1968,
+  "died": null,
+  "nationality": [
+    "Spain"
+  ],
+  "occupations": [
+    "writer",
+    "musician",
+    "journalist",
+    "translator"
+  ],
+  "works": [
+    "Ikigai: The Japanese secret to a long and happy life",
+    "Love in Lowercase"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Francesc_Miralles_Contijoch.jpg/500px-Francesc_Miralles_Contijoch.jpg",
+    "credit": "Teogomez",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Francesc_Miralles_Contijoch.jpg"
+  },
+  "wikidata": "Q8962193",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Francesc_Miralles"
+  }
+}

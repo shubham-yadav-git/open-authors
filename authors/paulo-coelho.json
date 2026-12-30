@@ -1,0 +1,47 @@
+{
+  "id": "paulo-coelho",
+  "name": "Paulo Coelho",
+  "aliases": [
+    "Paulo Coelho De Souza",
+    "Paulo Coelho de Souza",
+    "پاؤلو کویلہو",
+    "पावलो कोएलो",
+    "পাওলো কোয়েলহো",
+    "পাওলো কোৱেলহো",
+    "ਪਾਉਲੋ ਕੋਲਹੋ",
+    "பவுலோ கோய்லோ",
+    "ಪಾವ್ಲೊ ಕೊಯೆಲೊ",
+    "പൗലോ കൊയ് ലോ"
+  ],
+  "bio": "Brazilian lyricist and novelist. Born in 1947. Known for The Alchemist, The Fifth Mountain, Veronika Decides to Die, Eleven Minutes, Brida.",
+  "bio_license": "CC0-1.0",
+  "born": 1947,
+  "died": null,
+  "nationality": [
+    "Brazil"
+  ],
+  "occupations": [
+    "writer",
+    "novelist",
+    "composer",
+    "poet lawyer"
+  ],
+  "works": [
+    "The Alchemist",
+    "The Fifth Mountain",
+    "Veronika Decides to Die",
+    "Eleven Minutes",
+    "Brida"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Paulo_Coelho%2C_June_2024.jpg/500px-Paulo_Coelho%2C_June_2024.jpg",
+    "credit": "Lula Oficial",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Paulo_Coelho,_June_2024.jpg"
+  },
+  "wikidata": "Q12881",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Paulo_Coelho"
+  }
+}

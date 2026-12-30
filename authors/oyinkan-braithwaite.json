@@ -1,0 +1,35 @@
+{
+  "id": "oyinkan-braithwaite",
+  "name": "Oyinkan Braithwaite",
+  "aliases": [
+    "اوینکن بریتھویٹ"
+  ],
+  "bio": "Nigerian-UK author. Born in 1988. Known for My Sister, the Serial Killer.",
+  "bio_license": "CC0-1.0",
+  "born": 1988,
+  "died": null,
+  "nationality": [
+    "Nigeria",
+    "United Kingdom"
+  ],
+  "occupations": [
+    "writer",
+    "editor",
+    "production manager",
+    "illustrator"
+  ],
+  "works": [
+    "My Sister, the Serial Killer"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Oyinkan_Braithwaite_en_2026_01.png/500px-Oyinkan_Braithwaite_en_2026_01.png",
+    "credit": "librairie mollat",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Oyinkan_Braithwaite_en_2026_01.png"
+  },
+  "wikidata": "Q64532867",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Oyinkan_Braithwaite"
+  }
+}

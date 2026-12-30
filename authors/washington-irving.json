@@ -1,0 +1,48 @@
+{
+  "id": "washington-irving",
+  "name": "Washington Irving",
+  "aliases": [
+    "Diedrich Knickerbocker",
+    "Geoffrey Crayon",
+    "Lauuncelot Langstaff",
+    "ارونگ، واشنگٹن",
+    "वाशिंगटन अर्विंग",
+    "ওয়াশিংটন আরভিং",
+    "ਵਾਸ਼ਿੰਗਟਨ ਇਰਵਿੰਗ",
+    "வாசிங்டன் இர்விங்",
+    "ಅರ್ವಿಂಗ್ ವಾಷಿಂಗ್ಟನ್",
+    "വാഷിങ്ടൺ ഇർവിംഗ്"
+  ],
+  "bio": "American writer, historian and diplomat. Born in 1783, died in 1859. Known for The Legend of Sleepy Hollow, Rip Van Winkle, The Spectre Bridegroom, Tales of the Alhambra, The Sketch Book of Geoffrey Crayon, Gent..",
+  "bio_license": "CC0-1.0",
+  "born": 1783,
+  "died": 1859,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "politician",
+    "lawyer",
+    "writer",
+    "essayist"
+  ],
+  "works": [
+    "The Legend of Sleepy Hollow",
+    "Rip Van Winkle",
+    "The Spectre Bridegroom",
+    "Tales of the Alhambra",
+    "The Sketch Book of Geoffrey Crayon, Gent."
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Portrait_of_Washington_Irving_attr._to_Charles_Robert_Leslie.jpg/500px-Portrait_of_Washington_Irving_attr._to_Charles_Robert_Leslie.jpg",
+    "credit": "Attributed to Charles Robert Leslie",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Washington_Irving_attr._to_Charles_Robert_Leslie.jpg"
+  },
+  "wikidata": "Q181667",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Washington_Irving",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%B5%E0%A4%BE%E0%A4%B6%E0%A4%BF%E0%A4%82%E0%A4%97%E0%A4%9F%E0%A4%A8_%E0%A4%85%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BF%E0%A4%82%E0%A4%97"
+  }
+}

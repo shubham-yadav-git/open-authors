@@ -1,0 +1,19 @@
+{
+  "id": "aylmer-maude",
+  "name": "Aylmer Maude",
+  "aliases": [],
+  "bio": "English writer and translator. Born in 1858, died in 1938.",
+  "bio_license": "CC0-1.0",
+  "born": 1858,
+  "died": 1938,
+  "nationality": [],
+  "occupations": [
+    "translator",
+    "writer",
+    "editor"
+  ],
+  "works": [],
+  "photo": null,
+  "wikidata": "Q18730012",
+  "wikipedia": {}
+}

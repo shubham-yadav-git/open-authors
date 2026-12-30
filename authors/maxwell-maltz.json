@@ -1,0 +1,30 @@
+{
+  "id": "maxwell-maltz",
+  "name": "Maxwell Maltz",
+  "aliases": [],
+  "bio": "American plastic surgeon, self-help author. Born in 1889, died in 1975.",
+  "bio_license": "CC0-1.0",
+  "born": 1889,
+  "died": 1975,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "physician",
+    "writer",
+    "playwright",
+    "surgeon"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Maxwell_Maltz_USD_Alcal%C3%A1_1975_%282%29.jpg/500px-Maxwell_Maltz_USD_Alcal%C3%A1_1975_%282%29.jpg",
+    "credit": "Unknown photographer",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Maxwell_Maltz_USD_Alcal%C3%A1_1975_(2).jpg"
+  },
+  "wikidata": "Q2917328",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Maxwell_Maltz"
+  }
+}

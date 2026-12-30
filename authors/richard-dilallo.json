@@ -1,0 +1,26 @@
+{
+  "id": "richard-dilallo",
+  "name": "Richard DiLallo",
+  "aliases": [],
+  "bio": "American writer. Known for Alex Cross's Trial.",
+  "bio_license": "CC0-1.0",
+  "born": null,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "writer",
+    "creative director",
+    "executive vice president",
+    "journalist"
+  ],
+  "works": [
+    "Alex Cross's Trial"
+  ],
+  "photo": null,
+  "wikidata": "Q7325190",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Richard_DiLallo"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "charlotte-bronte",
+  "name": "Charlotte Brontë",
+  "aliases": [
+    "Captain Tree",
+    "Charles Wellesley",
+    "Charlotte Bront",
+    "Charlotte Bronte",
+    "Charlotte Nicholls",
+    "Currer Bell",
+    "Douro",
+    "Florian Wellesley",
+    "Karlotta Bronte",
+    "Lord Charles Albert",
+    "Mrs. A. B. Nicholls",
+    "Mrs. Arthur Bell NichollsMrs. Arthur Bell Nicholls",
+    "Sharlotta Bronte",
+    "Tree",
+    "شارلٹ برونٹی",
+    "करर बेल",
+    "चार्लोट ब्रोंटे",
+    "चार्ल्स वेलेस्ली",
+    "डोरो",
+    "फ्लोरियन वेलेस्ली",
+    "शार्लोट निकोल्स",
+    "श्रीमती आर्थर बेल निकोल्स",
+    "শার্লট ব্রন্টি",
+    "ਸ਼ਾਰਲੋਟ ਬਰਾਂਟੇ",
+    "ಚಾರ್ಲೋಟ್ ಬ್ರಾಂಟೆ",
+    "ഷാർലറ്റ് ബ്രോണ്ടെ"
+  ],
+  "bio": "British novelist and poet. Born in 1816, died in 1855. Known for Jane Eyre, Villette, Shirley, The Professor, Poems by Currer, Ellis, and Acton Bell.",
+  "bio_license": "CC0-1.0",
+  "born": 1816,
+  "died": 1855,
+  "nationality": [
+    "United Kingdom of Great Britain and Ireland"
+  ],
+  "occupations": [
+    "poet",
+    "novelist",
+    "writer",
+    "governess"
+  ],
+  "works": [
+    "Jane Eyre",
+    "Villette",
+    "Shirley",
+    "The Professor",
+    "Poems by Currer, Ellis, and Acton Bell"
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/CBRichmond.png",
+    "credit": "George Richmond",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:CBRichmond.png"
+  },
+  "wikidata": "Q127332",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Charlotte_Bront%C3%AB"
+  }
+}

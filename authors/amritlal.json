@@ -1,0 +1,45 @@
+{
+  "id": "amritlal",
+  "name": "Amritlal Nagar",
+  "aliases": [
+    "Amritlal",
+    "अमृत लाल नागर",
+    "अमृतलाल नागर",
+    "অমৃতলাল নাগর",
+    "ਅੰਮ੍ਰਿਤਲਾਲ ਨਾਗਰ",
+    "અમૃતલાલ નાગર",
+    "ଅମୃତଲାଲ ନାଗର",
+    "அமிர்தலால் நாகர்",
+    "అమ్రిత్లాల్ నాగర్",
+    "ಅಮೃತ್ಲಾಲ್ ನಗರ",
+    "അമ്രിത് ലാല്‍ നഗർ"
+  ],
+  "bio": "Hindi-language writer. Born in 1916, died in 1990. Known for Amrit Aur Vish.",
+  "bio_license": "CC0-1.0",
+  "born": 1916,
+  "died": 1990,
+  "nationality": [
+    "British Raj",
+    "India"
+  ],
+  "occupations": [
+    "writer",
+    "novelist"
+  ],
+  "works": [
+    "Amrit Aur Vish"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Amrit_Lal_Nagar.jpg/500px-Amrit_Lal_Nagar.jpg",
+    "credit": "Vashishtha30",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Amrit_Lal_Nagar.jpg"
+  },
+  "wikidata": "Q4748691",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Amritlal_Nagar",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%AE%E0%A5%83%E0%A4%A4%E0%A4%B2%E0%A4%BE%E0%A4%B2_%E0%A4%A8%E0%A4%BE%E0%A4%97%E0%A4%B0"
+  },
+  "edited": true
+}

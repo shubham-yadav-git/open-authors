@@ -1,0 +1,24 @@
+{
+  "id": "john-mankiewicz",
+  "name": "John Mankiewicz",
+  "aliases": [],
+  "bio": "American screenwriter and producer. Born in 1954.",
+  "bio_license": "CC0-1.0",
+  "born": 1954,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "executive producer",
+    "screenwriter",
+    "actor",
+    "television producer"
+  ],
+  "works": [],
+  "photo": null,
+  "wikidata": "Q3181991",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/John_Mankiewicz"
+  }
+}

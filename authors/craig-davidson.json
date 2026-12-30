@@ -1,0 +1,35 @@
+{
+  "id": "craig-davidson",
+  "name": "Craig Davidson",
+  "aliases": [
+    "Nick Cutter",
+    "Patrick Lestewka"
+  ],
+  "bio": "Canadian author. Born in 1976. Known for Rust and Bone.",
+  "bio_license": "CC0-1.0",
+  "born": 1976,
+  "died": null,
+  "nationality": [
+    "Canada"
+  ],
+  "occupations": [
+    "writer",
+    "novelist",
+    "screenwriter",
+    "choreographer"
+  ],
+  "works": [
+    "Rust and Bone"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Craig_Davidson_-_Eden_Mills_Writers_Festival_-_2015_%28DanH-0145%29_%28cropped%29.jpg/500px-Craig_Davidson_-_Eden_Mills_Writers_Festival_-_2015_%28DanH-0145%29_%28cropped%29.jpg",
+    "credit": "Dan Harasymchuk",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Craig_Davidson_-_Eden_Mills_Writers_Festival_-_2015_(DanH-0145)_(cropped).jpg"
+  },
+  "wikidata": "Q3001999",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Craig_Davidson"
+  }
+}

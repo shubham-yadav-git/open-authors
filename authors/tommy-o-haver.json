@@ -1,0 +1,26 @@
+{
+  "id": "tommy-o-haver",
+  "name": "Tommy O'Haver",
+  "aliases": [
+    "ٹومی او ہیور"
+  ],
+  "bio": "American screenwriter, film director. Born in 1968.",
+  "bio_license": "CC0-1.0",
+  "born": 1968,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "film director",
+    "screenwriter",
+    "actor",
+    "director"
+  ],
+  "works": [],
+  "photo": null,
+  "wikidata": "Q329958",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Tommy_O%27Haver"
+  }
+}

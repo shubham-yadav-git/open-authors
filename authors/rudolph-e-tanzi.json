@@ -1,0 +1,36 @@
+{
+  "id": "rudolph-e-tanzi",
+  "name": "Rudolph E. Tanzi",
+  "aliases": [
+    "Rudolph E Tanzi",
+    "Rudolph Emile Tanzi",
+    "Rudolph Tanzi"
+  ],
+  "bio": "Neurologist, geneticist, researcher, university teacher. Born in 1958. Known for Amyloid β Protein Gene: cDNA, mRNA Distribution, and Genetic Linkage Near the Alzheimer Locus.",
+  "bio_license": "CC0-1.0",
+  "born": 1958,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "neurologist",
+    "geneticist",
+    "researcher",
+    "university teacher"
+  ],
+  "works": [
+    "Amyloid β Protein Gene: cDNA, mRNA Distribution, and Genetic Linkage Near the Alzheimer Locus"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Rudolph_Tanzi.jpg/500px-Rudolph_Tanzi.jpg",
+    "credit": "Neurogenie",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rudolph_Tanzi.jpg"
+  },
+  "wikidata": "Q17144968",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Rudolph_E._Tanzi"
+  }
+}

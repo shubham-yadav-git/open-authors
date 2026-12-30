@@ -1,0 +1,28 @@
+{
+  "id": "derek-kolstad",
+  "name": "Derek Kolstad",
+  "aliases": [],
+  "bio": "American screenwriter. Born in 1974.",
+  "bio_license": "CC0-1.0",
+  "born": 1974,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "screenwriter",
+    "film producer"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Derek_Kolstad_at_the_2025_Toronto_International_Film_Festival_for_Normal_%28cropped%29.jpg/500px-Derek_Kolstad_at_the_2025_Toronto_International_Film_Festival_for_Normal_%28cropped%29.jpg",
+    "credit": "Kevin Payravi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Derek_Kolstad_at_the_2025_Toronto_International_Film_Festival_for_Normal_(cropped).jpg"
+  },
+  "wikidata": "Q30136697",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Derek_Kolstad"
+  }
+}

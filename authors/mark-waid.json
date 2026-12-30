@@ -1,0 +1,30 @@
+{
+  "id": "mark-waid",
+  "name": "Mark Waid",
+  "aliases": [],
+  "bio": "American comics writer. Born in 1962.",
+  "bio_license": "CC0-1.0",
+  "born": 1962,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "comics writer",
+    "screenwriter",
+    "novelist",
+    "editing staff"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Mark_Waid_at_Big_Lick_ComicCon_2026_01.jpg/500px-Mark_Waid_at_Big_Lick_ComicCon_2026_01.jpg",
+    "credit": "John Manard",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mark_Waid_at_Big_Lick_ComicCon_2026_01.jpg"
+  },
+  "wikidata": "Q594438",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Mark_Waid"
+  }
+}

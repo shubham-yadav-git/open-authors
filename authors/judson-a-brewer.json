@@ -1,0 +1,29 @@
+{
+  "id": "judson-a-brewer",
+  "name": "Judson A. Brewer",
+  "aliases": [
+    "Judson Brewer"
+  ],
+  "bio": "American psychiatrist, neuroscientist and author. Born in 1974.",
+  "bio_license": "CC0-1.0",
+  "born": 1974,
+  "died": null,
+  "nationality": [],
+  "occupations": [
+    "neuroscientist",
+    "psychiatrist",
+    "psychologist"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Dr._Jud_Brewer.jpg/500px-Dr._Jud_Brewer.jpg",
+    "credit": "Judsonbrewer",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dr._Jud_Brewer.jpg"
+  },
+  "wikidata": "Q63456235",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Judson_A._Brewer"
+  }
+}

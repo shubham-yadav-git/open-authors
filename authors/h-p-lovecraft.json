@@ -1,0 +1,49 @@
+{
+  "id": "h-p-lovecraft",
+  "name": "H. P. Lovecraft",
+  "aliases": [
+    "E'ch-Pi-El",
+    "Grandpa Theobald",
+    "HPL",
+    "Howard P. Lovecraft",
+    "Howard Phillips Lovecraft",
+    "Lovecraft",
+    "Ward Phillips",
+    "ایچ پی لو کرافٹ",
+    "एचपी लवक्राफ्ट",
+    "এইচ. পি. লাভক্র্যাফট",
+    "எச். பி. லவ்கிராஃப்ட்"
+  ],
+  "bio": "American writer and editor. Born in 1890, died in 1937. Known for The Call of Cthulhu, The Shadow Out of Time, At the Mountains of Madness, The Case of Charles Dexter Ward, The Cats of Ulthar.",
+  "bio_license": "CC0-1.0",
+  "born": 1890,
+  "died": 1937,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "novelist",
+    "poet",
+    "journalist",
+    "science fiction writer"
+  ],
+  "works": [
+    "The Call of Cthulhu",
+    "The Shadow Out of Time",
+    "At the Mountains of Madness",
+    "The Case of Charles Dexter Ward",
+    "The Cats of Ulthar"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/H._P._Lovecraft%2C_June_1934.jpg/500px-H._P._Lovecraft%2C_June_1934.jpg",
+    "credit": "Lucius B. Truesdell",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:H._P._Lovecraft,_June_1934.jpg"
+  },
+  "wikidata": "Q169566",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/H._P._Lovecraft",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%8F%E0%A4%9A%E0%A4%AA%E0%A5%80_%E0%A4%B2%E0%A4%B5%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%AB%E0%A5%8D%E0%A4%9F"
+  }
+}

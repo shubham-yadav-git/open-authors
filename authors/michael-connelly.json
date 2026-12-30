@@ -1,0 +1,45 @@
+{
+  "id": "michael-connelly",
+  "name": "Michael Connelly",
+  "aliases": [
+    "Connelly",
+    "Eleanor Wish",
+    "Hotet",
+    "M. Connelly",
+    "M. J. Connelly",
+    "Michael J. Connelly",
+    "Michael Joseph Connelly",
+    "Roy Lindell",
+    "Räven",
+    "مائیکل کونلی"
+  ],
+  "bio": "American novelist, journalist, crime fiction writer, and screenwriter. Born in 1956. Known for The Black Echo, Blood Work, The Poet.",
+  "bio_license": "CC0-1.0",
+  "born": 1956,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "writer",
+    "journalist",
+    "crime fiction writer",
+    "chronicler"
+  ],
+  "works": [
+    "The Black Echo",
+    "Blood Work",
+    "The Poet"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/MConnelly.jpg/500px-MConnelly.jpg",
+    "credit": "Mark Coggins from San Francisco",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:MConnelly.jpg"
+  },
+  "wikidata": "Q313193",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Michael_Connelly"
+  }
+}

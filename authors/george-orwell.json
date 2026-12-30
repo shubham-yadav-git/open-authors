@@ -1,0 +1,51 @@
+{
+  "id": "george-orwell",
+  "name": "George Orwell",
+  "aliases": [
+    "Eric Arthur Blair",
+    "Eric Blair",
+    "John Freeman",
+    "Orwell",
+    "P. S. Burton",
+    "جارج اورویل",
+    "जॉर्ज ऑरवेल",
+    "जॉर्ज ऑर्वेल",
+    "জর্জ অরওয়েল",
+    "জৰ্জ অৰৱেল",
+    "ਜੌਰਜ ਓਰਵੈਲ",
+    "ஜார்ஜ் ஆர்வெல்",
+    "జార్జ్ ఆర్వెల్",
+    "ಜಾರ್ಜ್‌ ಆರ್ವೆಲ್‌",
+    "ജോർജ്ജ് ഓർവെൽ"
+  ],
+  "bio": "British writer and journalist. Born in 1903, died in 1950. Known for The Road to Wigan Pier, Homage to Catalonia, Animal Farm, Nineteen Eighty-Four, Burmese Days.",
+  "bio_license": "CC0-1.0",
+  "born": 1903,
+  "died": 1950,
+  "nationality": [
+    "United Kingdom",
+    "United Kingdom of Great Britain and Ireland"
+  ],
+  "occupations": [
+    "writer"
+  ],
+  "works": [
+    "The Road to Wigan Pier",
+    "Homage to Catalonia",
+    "Animal Farm",
+    "Nineteen Eighty-Four",
+    "Burmese Days"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/George_Orwell%2C_c._1940_%2841928180381%29.jpg/500px-George_Orwell%2C_c._1940_%2841928180381%29.jpg",
+    "credit": "Cassowary Colorizations",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:George_Orwell,_c._1940_(41928180381).jpg"
+  },
+  "wikidata": "Q3335",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/George_Orwell",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A5%89%E0%A4%B0%E0%A5%8D%E0%A4%9C_%E0%A4%91%E0%A4%B0%E0%A4%B5%E0%A5%87%E0%A4%B2"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "mary-shelley",
+  "name": "Mary Shelley",
+  "aliases": [
+    "Mary Godwin",
+    "Mary Wollstonecraft Godwin",
+    "Mary Wollstonecraft Shelley",
+    "میری شیلی",
+    "मैरी शेली",
+    "মেৰী শ্বেলী",
+    "ম্যারি শেলি",
+    "ਮੇਰੀ ਸ਼ੈਲੀ",
+    "ମେରୀ ସେଲୀ",
+    "மேரி செல்லி",
+    "మేరీ షెల్లీ",
+    "മേരി ഷെല്ലി"
+  ],
+  "bio": "English writer. Born in 1797, died in 1851. Known for The Last Man, Frankenstein; or, The Modern Prometheus.",
+  "bio_license": "CC0-1.0",
+  "born": 1797,
+  "died": 1851,
+  "nationality": [
+    "United Kingdom of Great Britain and Ireland",
+    "Kingdom of Great Britain",
+    "United Kingdom"
+  ],
+  "occupations": [
+    "writer",
+    "travel writer",
+    "novelist",
+    "essayist"
+  ],
+  "works": [
+    "The Last Man",
+    "Frankenstein; or, The Modern Prometheus"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Richard_Rothwell_%281800-1868%29_-_Mary_Wollstonecraft_Shelley_-_NPG_1235_-_National_Portrait_Gallery.jpg/500px-Richard_Rothwell_%281800-1868%29_-_Mary_Wollstonecraft_Shelley_-_NPG_1235_-_National_Portrait_Gallery.jpg",
+    "credit": "Richard Rothwell",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Richard_Rothwell_(1800-1868)_-_Mary_Wollstonecraft_Shelley_-_NPG_1235_-_National_Portrait_Gallery.jpg"
+  },
+  "wikidata": "Q47152",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Mary_Shelley"
+  }
+}

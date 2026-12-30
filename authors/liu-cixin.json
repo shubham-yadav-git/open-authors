@@ -1,0 +1,46 @@
+{
+  "id": "liu-cixin",
+  "name": "Liu Cixin",
+  "aliases": [
+    "Big Liu",
+    "Ci-Xin Liu",
+    "Cixin Liu",
+    "Da Liu",
+    "Daliu",
+    "Liu Ci Xin",
+    "Liu Ci-Xin",
+    "Liu Da",
+    "Liucixin",
+    "ലിയു സിക്സിൻ"
+  ],
+  "bio": "Chinese science fiction writer. Born in 1963. Known for The Three-Body Problem, The Dark Forest, Death's End, The Wandering Earth, Hold Up the Sky.",
+  "bio_license": "CC0-1.0",
+  "born": 1963,
+  "died": null,
+  "nationality": [
+    "People's Republic of China"
+  ],
+  "occupations": [
+    "science fiction writer",
+    "engineer",
+    "writer"
+  ],
+  "works": [
+    "The Three-Body Problem",
+    "The Dark Forest",
+    "Death's End",
+    "The Wandering Earth",
+    "Hold Up the Sky"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Geek_Bar_Tor_authors_event_-_Cixin_Liu_%2818397919319%29.jpg/500px-Geek_Bar_Tor_authors_event_-_Cixin_Liu_%2818397919319%29.jpg",
+    "credit": "opacity from Chicago",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Geek_Bar_Tor_authors_event_-_Cixin_Liu_(18397919319).jpg"
+  },
+  "wikidata": "Q607588",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Liu_Cixin"
+  }
+}

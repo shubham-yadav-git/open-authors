@@ -1,0 +1,43 @@
+{
+  "id": "jared-diamond",
+  "name": "Jared Diamond",
+  "aliases": [
+    "Jared M. Diamond",
+    "Jared Mason Diamond",
+    "جیرڈ ڈائمنڈ",
+    "জাৰেড ডায়মণ্ড",
+    "জ্যারেড ডায়মন্ড",
+    "ஜேரட் டயமண்ட்"
+  ],
+  "bio": "American scientist, historian, and author. Born in 1937. Known for The Third Chimpanzee, Why Is Sex Fun?, Guns, Germs, and Steel, Collapse: How Societies Choose to Fail or Succeed, The World Until Yesterday.",
+  "bio_license": "CC0-1.0",
+  "born": 1937,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "physiologist",
+    "geographer",
+    "writer",
+    "university teacher"
+  ],
+  "works": [
+    "The Third Chimpanzee",
+    "Why Is Sex Fun?",
+    "Guns, Germs, and Steel",
+    "Collapse: How Societies Choose to Fail or Succeed",
+    "The World Until Yesterday"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Jared_Diamond_author_academic.jpg/500px-Jared_Diamond_author_academic.jpg",
+    "credit": "Kenneth Zirkel",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jared_Diamond_author_academic.jpg"
+  },
+  "wikidata": "Q205772",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Jared_Diamond"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "louise-maude",
+  "name": "Louise Maude",
+  "aliases": [
+    "Louise Shanks Maude"
+  ],
+  "bio": "Translator. Born in 1855, died in 1939.",
+  "bio_license": "CC0-1.0",
+  "born": 1855,
+  "died": 1939,
+  "nationality": [
+    "Russian Empire"
+  ],
+  "occupations": [
+    "translator"
+  ],
+  "works": [],
+  "photo": null,
+  "wikidata": "Q20738551",
+  "wikipedia": {}
+}

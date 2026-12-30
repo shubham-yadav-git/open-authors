@@ -1,0 +1,30 @@
+{
+  "id": "tess-gerritsen",
+  "name": "Tess Gerritsen",
+  "aliases": [],
+  "bio": "American novelist. Born in 1953.",
+  "bio_license": "CC0-1.0",
+  "born": 1953,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "writer",
+    "novelist",
+    "physician",
+    "television writer"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/TessGerritsenedit.jpg/500px-TessGerritsenedit.jpg",
+    "credit": "TessGerritsen.jpg : Jacob Gerritsen",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:TessGerritsenedit.jpg"
+  },
+  "wikidata": "Q6950",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Tess_Gerritsen"
+  }
+}

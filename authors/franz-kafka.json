@@ -1,0 +1,52 @@
+{
+  "id": "franz-kafka",
+  "name": "Franz Kafka",
+  "aliases": [
+    "František Kafka",
+    "Kafka",
+    "فرانز کافکا",
+    "फ़्रांत्स काफ़्का",
+    "फ्रांत्स काफ्का",
+    "ফ্রান্‌ৎস কাফকা",
+    "ফ্ৰান্‌জ কাফ্‌কা",
+    "ਫ਼ਰਾਂਜ਼ ਕਾਫ਼ਕਾ",
+    "ફ્રાન્ઝ કાફકા",
+    "பிராண்ஸ் காஃப்கா",
+    "ఫ్రాంజ్ కాఫ్కా",
+    "ಫ್ರ್ಯಾನ್ಝ್ ಕಾಫ್ಕ",
+    "ഫ്രാൻസ് കാഫ്‌ക"
+  ],
+  "bio": "Bohemian writer from Prague. Born in 1883, died in 1924. Known for The Metamorphosis, The Trial, The Castle, Before the Law, Lost in America.",
+  "bio_license": "CC0-1.0",
+  "born": 1883,
+  "died": 1924,
+  "nationality": [
+    "Cisleithania",
+    "Czechoslovakia"
+  ],
+  "occupations": [
+    "novelist",
+    "fabulist",
+    "short story writer",
+    "aphorist"
+  ],
+  "works": [
+    "The Metamorphosis",
+    "The Trial",
+    "The Castle",
+    "Before the Law",
+    "Lost in America"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Franz_Kafka%2C_1923.jpg/500px-Franz_Kafka%2C_1923.jpg",
+    "credit": "Unknown photographer",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Franz_Kafka,_1923.jpg"
+  },
+  "wikidata": "Q905",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Franz_Kafka",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%AB%E0%A5%8D%E0%A4%B0%E0%A5%88%E0%A4%82%E0%A4%9C_%E0%A4%95%E0%A4%BE%E0%A4%AB%E0%A5%8D%E0%A4%95%E0%A4%BE"
+  }
+}

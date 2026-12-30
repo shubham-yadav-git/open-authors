@@ -1,0 +1,63 @@
+{
+  "id": "j-k-rowling",
+  "name": "J. K. Rowling",
+  "aliases": [
+    "J K Rowling",
+    "J.K. Rowling",
+    "J.K.Rowling",
+    "JK Rowling",
+    "JKR",
+    "Joanne K. Rowling",
+    "Joanne Kathleen Rowling",
+    "Joanne Murray",
+    "Joanne Rowling",
+    "Robert Galbraith",
+    "Rowling",
+    "جے کے رولنگ",
+    "जे. के. रॉलिंग",
+    "जे. के. रोलिंग",
+    "जे.के. रोलिंग",
+    "जे॰ के॰ रोलिंग",
+    "जोआन रोलिंग",
+    "জে কে রাউলিং",
+    "জে. কে. ৰাউলিং",
+    "ਜੇ. ਕੇ. ਰਾਓਲਿੰਗ",
+    "ଜେ. କେ ରୋଲିଙ୍ଗ",
+    "ஜே. கே. ரௌலிங்",
+    "జే. కే. రౌలింగ్",
+    "ಜೆ.ಕೆ.ರೌಲಿಂಗ್",
+    "ജെ.കെ. റൗളിംഗ്"
+  ],
+  "bio": "English author. Born in 1965. Known for Harry Potter, Harry Potter and the Philosopher's Stone, Harry Potter and the Chamber of Secrets, Harry Potter and the Prisoner of Azkaban, Harry Potter and the Goblet of Fire.",
+  "bio_license": "CC0-1.0",
+  "born": 1965,
+  "died": null,
+  "nationality": [
+    "United Kingdom"
+  ],
+  "occupations": [
+    "film producer",
+    "writer",
+    "novelist",
+    "children's writer"
+  ],
+  "works": [
+    "Harry Potter",
+    "Harry Potter and the Philosopher's Stone",
+    "Harry Potter and the Chamber of Secrets",
+    "Harry Potter and the Prisoner of Azkaban",
+    "Harry Potter and the Goblet of Fire"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/J._K._Rowling_2010.jpg/500px-J._K._Rowling_2010.jpg",
+    "credit": "Daniel Ogren",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:J._K._Rowling_2010.jpg"
+  },
+  "wikidata": "Q34660",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/J._K._Rowling",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A5%87%E0%A5%B0_%E0%A4%95%E0%A5%87%E0%A5%B0_%E0%A4%B0%E0%A5%8B%E0%A4%B2%E0%A4%BF%E0%A4%82%E0%A4%97"
+  }
+}

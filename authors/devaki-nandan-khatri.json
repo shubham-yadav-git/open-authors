@@ -1,0 +1,44 @@
+{
+  "id": "devaki-nandan-khatri",
+  "name": "Devaki Nandan Khatri",
+  "aliases": [
+    "دیوکی نندن کھتری",
+    "देवकी नंदन खत्री",
+    "देवकी नन्दन खत्री",
+    "देवकीनंदन खत्री",
+    "देवकीनन्दन खत्री",
+    "बाबू देवकी नंदन खत्री",
+    "দেৱকীনন্দন খত্ৰী",
+    "ਦੇਵਕੀਨੰਦਨ ਖਤਰੀ",
+    "దేవకి నందన్ ఖాత్రి",
+    "ദേവകീനന്ദൻ ഖത്രി"
+  ],
+  "bio": "Indian writer, novelist. Born in 1861, died in 1913. Known for Chandrakanta, Bhootnath.",
+  "bio_license": "CC0-1.0",
+  "born": 1861,
+  "died": 1913,
+  "nationality": [
+    "British Raj"
+  ],
+  "occupations": [
+    "writer",
+    "novelist",
+    "publisher"
+  ],
+  "works": [
+    "Chandrakanta",
+    "Bhootnath"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Devaki_Nandan_Khatri_1.JPG/500px-Devaki_Nandan_Khatri_1.JPG",
+    "credit": "Sushil139",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Devaki_Nandan_Khatri_1.JPG"
+  },
+  "wikidata": "Q5266444",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Devaki_Nandan_Khatri",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%A6%E0%A5%87%E0%A4%B5%E0%A4%95%E0%A5%80%E0%A4%A8%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A4%A8_%E0%A4%96%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80"
+  }
+}

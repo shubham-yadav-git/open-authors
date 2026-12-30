@@ -1,0 +1,59 @@
+{
+  "id": "fyodor-dostoyevsky",
+  "name": "Fyodor Dostoyevsky",
+  "aliases": [
+    "Doestoevsky",
+    "Dostoievski",
+    "F.M. Dostoiewski",
+    "Fyodor Doestoevsky",
+    "Fyodor Dostoevsky",
+    "Fyodor Dostoievski",
+    "Fyodor Mikhailovich Dostoevsky",
+    "Fyodor Mikhaylovich Dostoievski",
+    "Fyodor Mikhaylovich Dostoyevsky",
+    "Fëdor Mihajlovič Dostoevskij",
+    "فیودر دوستوئیفسکی",
+    "दस्तायेवस्की",
+    "दोस्तोवस्की",
+    "फ़्योदोर दोस्तोयेव्स्की",
+    "फ्योदर दस्तयेवस्की",
+    "ফিওদোর দস্তয়েভ্‌স্কি",
+    "ফিওদোৰ দস্তয়েভস্কি",
+    "ਫਿਉਦਰ ਦੋਸਤੋਵਸਕੀ",
+    "பியோதர் தஸ்தயெவ்ஸ்கி",
+    "ఫ్యోడర్ దోస్తయోవ్స్కీ",
+    "ഫിയോദർ ദസ്തയേവ്‌സ്കി"
+  ],
+  "bio": "Russian novelist and philosopher. Born in 1821, died in 1881. Known for Notes from Underground, Crime and Punishment, The Idiot, Demons, The Brothers Karamazov.",
+  "bio_license": "CC0-1.0",
+  "born": 1821,
+  "died": 1881,
+  "nationality": [
+    "Russian Empire"
+  ],
+  "occupations": [
+    "translator",
+    "poet",
+    "novelist",
+    "essayist"
+  ],
+  "works": [
+    "Notes from Underground",
+    "Crime and Punishment",
+    "The Idiot",
+    "Demons",
+    "The Brothers Karamazov"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg/500px-Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg",
+    "credit": "Vasily Perov",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg"
+  },
+  "wikidata": "Q991",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%AB%E0%A4%BC%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%A6%E0%A5%8B%E0%A4%B0_%E0%A4%A6%E0%A5%8B%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%AF%E0%A5%87%E0%A4%B5%E0%A5%8D%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%80"
+  }
+}

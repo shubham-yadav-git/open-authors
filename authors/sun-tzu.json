@@ -1,0 +1,44 @@
+{
+  "id": "sun-tzu",
+  "name": "Sun Tzu",
+  "aliases": [
+    "Suen Tzyy",
+    "Suentzyy",
+    "Sun Wu",
+    "सून त्सु",
+    "চুন জু",
+    "সুন সু",
+    "ਸਨ ਜੁ",
+    "சுன் சூ",
+    "సన్-జు",
+    "സൺ ത്സൂ"
+  ],
+  "bio": "6th century BCE Chinese general and military strategist. Born in 544 BCE, died in 496 BCE. Known for The Art of War.",
+  "bio_license": "CC0-1.0",
+  "born": -544,
+  "died": -496,
+  "nationality": [
+    "Qi",
+    "Wu"
+  ],
+  "occupations": [
+    "writer",
+    "philosopher",
+    "military personnel"
+  ],
+  "works": [
+    "The Art of War"
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/%E5%90%B4%E5%8F%B8%E9%A9%AC%E5%AD%99%E6%AD%A6.jpg",
+    "credit": "Unknown author Unknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%90%B4%E5%8F%B8%E9%A9%AC%E5%AD%99%E6%AD%A6.jpg"
+  },
+  "wikidata": "Q37151",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Sun_Tzu",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A5%82%E0%A4%A8_%E0%A4%A4%E0%A5%8D%E0%A4%9C%E0%A4%BC%E0%A5%82"
+  }
+}

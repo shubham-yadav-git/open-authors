@@ -1,0 +1,63 @@
+{
+  "id": "premchand",
+  "name": "Premchand",
+  "aliases": [
+    "Dhanpat Rai",
+    "Dhanpat Rai Shrivastava",
+    "Munshi Premchand",
+    "Premacanda",
+    "Premcand",
+    "Premtschand",
+    "پریم چند",
+    "धनपत राय",
+    "नवाब राय",
+    "नवाबराय",
+    "प्रेम चंद",
+    "प्रेम चन्द",
+    "प्रेमचंद",
+    "प्रेमचन्‍द",
+    "मुंशी प्रेमचंद",
+    "मुंशी प्रेमचन्द",
+    "প্ৰেমচন্দ",
+    "মুন্সি প্রেমচাঁদ",
+    "ਪ੍ਰੇਮਚੰਦ",
+    "પ્રેમચંદ",
+    "ପ୍ରେମଚାନ୍ଦ",
+    "பிரேம்சந்த்",
+    "ప్రేమ్‌చంద్",
+    "ಮುನ್ಶಿ ಪ್ರೇಮಚಂದ್ರ",
+    "മുൻഷി പ്രേംചന്ദ്"
+  ],
+  "bio": "Indian writer of Hindi and Urdu fiction; pioneer of social realism in Hindustani literature. Born in 1880, died in 1936. Known for Godaan, Bazaar-e-Husn, Karmabhoomi, Shatranj ke khiladi, Gaban.",
+  "bio_license": "CC0-1.0",
+  "born": 1880,
+  "died": 1936,
+  "nationality": [
+    "British Raj"
+  ],
+  "occupations": [
+    "novelist",
+    "screenwriter",
+    "writer",
+    "essayist"
+  ],
+  "works": [
+    "Godaan",
+    "Bazaar-e-Husn",
+    "Karmabhoomi",
+    "Shatranj ke khiladi",
+    "Gaban"
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Prem_chand.jpg",
+    "credit": "Ankur8563",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Prem_chand.jpg"
+  },
+  "wikidata": "Q174152",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Premchand",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%AE%E0%A4%9A%E0%A4%82%E0%A4%A6"
+  }
+}

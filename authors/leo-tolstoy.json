@@ -1,0 +1,58 @@
+{
+  "id": "leo-tolstoy",
+  "name": "Leo Tolstoy",
+  "aliases": [
+    "Count Lev Nikolayevich Tolstoy",
+    "Leo Tolstoi",
+    "Lev Nikolayevich Tolstoy",
+    "Lev Nikolayevich Tolstoĭ",
+    "Tolstoy, Leo, graf",
+    "Tolstoĭ, Lev Nikolaevich, graf",
+    "ٹالسٹائی",
+    "टाॅल्सटाॅय",
+    "लियो टाॅलस्टाॅय",
+    "लेव तोलस्तोय",
+    "ल्येव तल्स्तोय",
+    "লীঅ' টলষ্টয়",
+    "ল্যেভ তলস্তোয়",
+    "ਲਿਉ ਤਾਲਸਤਾਏ",
+    "લિયો ટોલ્સટૉય",
+    "ଲିଓ ଟଲସ୍ଟୟ",
+    "லியோ டால்ஸ்டாய்",
+    "లియో టాల్‌స్టాయ్",
+    "ಲಿಯೊ ಟಾಲ್‍ಸ್ಟಾಯ್",
+    "ലിയോ ടോൾസ്റ്റോയ്"
+  ],
+  "bio": "Russian author. Born in 1828, died in 1910. Known for War and Peace, Anna Karenina, A Confession, The Kingdom of God Is Within You, What Is Art?.",
+  "bio_license": "CC0-1.0",
+  "born": 1828,
+  "died": 1910,
+  "nationality": [
+    "Russian Empire"
+  ],
+  "occupations": [
+    "writer",
+    "playwright",
+    "philosopher",
+    "novelist"
+  ],
+  "works": [
+    "War and Peace",
+    "Anna Karenina",
+    "A Confession",
+    "The Kingdom of God Is Within You",
+    "What Is Art?"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/L.N.Tolstoy_Prokudin-Gorsky.jpg/500px-L.N.Tolstoy_Prokudin-Gorsky.jpg",
+    "credit": "Sergei Prokudin-Gorskii",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:L.N.Tolstoy_Prokudin-Gorsky.jpg"
+  },
+  "wikidata": "Q7243",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Leo_Tolstoy",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%B2%E0%A5%87%E0%A4%B5_%E0%A4%A4%E0%A5%8B%E0%A4%B2%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%AF"
+  }
+}

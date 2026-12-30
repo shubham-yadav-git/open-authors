@@ -1,0 +1,35 @@
+{
+  "id": "s-a-cosby",
+  "name": "S. A. Cosby",
+  "aliases": [
+    "S.A. Cosby",
+    "Shawn Andre Cosby",
+    "Shawn Cosby"
+  ],
+  "bio": "American author. Born in 1973. Known for All the Sinners Bleed.",
+  "bio_license": "CC0-1.0",
+  "born": 1973,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "novelist",
+    "funeral service professional",
+    "writer"
+  ],
+  "works": [
+    "All the Sinners Bleed"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/S._A._Cosby_8125966.jpg/500px-S._A._Cosby_8125966.jpg",
+    "credit": "Frypie",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:S._A._Cosby_8125966.jpg"
+  },
+  "wikidata": "Q98497315",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/S._A._Cosby"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "linwood-barclay",
+  "name": "Linwood Barclay",
+  "aliases": [],
+  "bio": "American born, Canadian humourist, author and former columnist. Born in 1955. Known for No Time For Goodbye.",
+  "bio_license": "CC0-1.0",
+  "born": 1955,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "journalist",
+    "novelist",
+    "writer",
+    "philologist"
+  ],
+  "works": [
+    "No Time For Goodbye"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Linwood_Barclay_-_Eden_Mills_Writers_Festival_-_2013_%28DanH-1952%29_%28cropped%29.jpg/500px-Linwood_Barclay_-_Eden_Mills_Writers_Festival_-_2013_%28DanH-1952%29_%28cropped%29.jpg",
+    "credit": "Dan Harasymchuk",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Linwood_Barclay_-_Eden_Mills_Writers_Festival_-_2013_(DanH-1952)_(cropped).jpg"
+  },
+  "wikidata": "Q1827131",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Linwood_Barclay"
+  }
+}

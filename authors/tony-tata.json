@@ -1,0 +1,37 @@
+{
+  "id": "tony-tata",
+  "name": "A. J. Tata",
+  "aliases": [
+    "A.J. Tata",
+    "AJ Tata",
+    "Anthony J. Tata",
+    "Anthony Jean Tata",
+    "Anthony Tata",
+    "Tony Tata"
+  ],
+  "bio": "Retired brigadier general of the United States Army. Born in 1959.",
+  "bio_license": "CC0-1.0",
+  "born": 1959,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "politician",
+    "novelist",
+    "military officer"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Tony_Tata_in_2013.jpg",
+    "credit": "NCDOTcommunications",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tony_Tata_in_2013.jpg"
+  },
+  "wikidata": "Q7823534",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Anthony_Tata"
+  },
+  "edited": true
+}

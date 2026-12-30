@@ -1,0 +1,52 @@
+{
+  "id": "satyajit-ray",
+  "name": "Satyajit Ray",
+  "aliases": [
+    "Manik Da",
+    "ستیہ جیت رائے",
+    "माणिक दा",
+    "सत्यजित राय",
+    "सत्यजित रे",
+    "সত্যজিৎ রায়",
+    "সত্যজিৎ ৰায়",
+    "ਸੱਤਿਆਜੀਤ ਰਾਏ",
+    "સત્યજીત રે",
+    "ସତ୍ୟଜିତ ରାୟ",
+    "சத்யஜித் ராய்",
+    "సత్యజిత్ రే",
+    "ಸತ್ಯಜಿತ್ ರೇ",
+    "സത്യജിത് റായ്"
+  ],
+  "bio": "Indian filmmaker and writer. Born in 1921, died in 1992. Known for Pather Panchali, Mahanagar, Two, Aparajito, Apur Sansar.",
+  "bio_license": "CC0-1.0",
+  "born": 1921,
+  "died": 1992,
+  "nationality": [
+    "India"
+  ],
+  "occupations": [
+    "film director",
+    "writer",
+    "composer",
+    "film producer"
+  ],
+  "works": [
+    "Pather Panchali",
+    "Mahanagar",
+    "Two",
+    "Aparajito",
+    "Apur Sansar"
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Satyajit_Ray_in_New_York_%28cropped%29.jpg",
+    "credit": "Dinu Alam Newyork",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Satyajit_Ray_in_New_York_(cropped).jpg"
+  },
+  "wikidata": "Q8873",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Satyajit_Ray",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A4%9C%E0%A4%BF%E0%A4%A4_%E0%A4%B0%E0%A4%BE%E0%A4%AF"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "duane-swierczynski",
+  "name": "Duane Swierczynski",
+  "aliases": [
+    "Duane Louis Swierczynski"
+  ],
+  "bio": "American writer. Born in 1972. Known for Expiration Date.",
+  "bio_license": "CC0-1.0",
+  "born": 1972,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "novelist",
+    "journalist",
+    "comics writer"
+  ],
+  "works": [
+    "Expiration Date"
+  ],
+  "photo": null,
+  "wikidata": "Q5310393",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Duane_Swierczynski"
+  }
+}

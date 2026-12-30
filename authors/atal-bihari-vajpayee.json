@@ -1,0 +1,47 @@
+{
+  "id": "atal-bihari-vajpayee",
+  "name": "Atal Bihari Vajpayee",
+  "aliases": [
+    "اٹل بہاری واجپائی",
+    "अटल",
+    "अटल जी",
+    "अटल बिहारी वाजपेयी",
+    "अटलबिहारी वाजपेयी",
+    "वाजपेयी जी",
+    "অটল বিহারী বাজপেয়ী",
+    "অটল বিহাৰী বাজপায়ী",
+    "ਅਟਲ ਬਿਹਾਰੀ ਵਾਜਪਾਈ",
+    "અટલ બિહારી વાજપેયી",
+    "ଅଟଳ ବିହାରୀ ବାଜପେୟୀ",
+    "அடல் பிகாரி வாச்பாய்",
+    "అటల్ బిహారీ వాజపేయి",
+    "ಅಟಲ್ ಬಿಹಾರಿ ವಾಜಪೇಯಿ",
+    "എ.ബി. വാജ്‌പേയി"
+  ],
+  "bio": "Prime Minister of India in 1996 and from 1998 to 2004. Born in 1924, died in 2018.",
+  "bio_license": "CC0-1.0",
+  "born": 1924,
+  "died": 2018,
+  "nationality": [
+    "India"
+  ],
+  "occupations": [
+    "politician",
+    "poet",
+    "journalist",
+    "writer"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Atal_Bihari_Vajpayee_%28crop_2%29.jpg/500px-Atal_Bihari_Vajpayee_%28crop_2%29.jpg",
+    "credit": "Government of India",
+    "license": "GODL-India",
+    "license_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+    "source": "https://commons.wikimedia.org/wiki/File:Atal_Bihari_Vajpayee_(crop_2).jpg"
+  },
+  "wikidata": "Q233289",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Atal_Bihari_Vajpayee",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%9F%E0%A4%B2_%E0%A4%AC%E0%A4%BF%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A5%80_%E0%A4%B5%E0%A4%BE%E0%A4%9C%E0%A4%AA%E0%A5%87%E0%A4%AF%E0%A5%80"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "bhagat-singh",
+  "name": "Bhagat Singh",
+  "aliases": [
+    "Shaheed Bhagat Singh",
+    "بھگت سنگھ",
+    "भगत सिंह",
+    "भगतसिंग",
+    "शहीद भगत सिंह",
+    "सरदार भगत सिंह",
+    "ভগৎ সিং",
+    "ਭਗਤ ਸਿੰਘ",
+    "ભગત સિંહ",
+    "ଭଗତ ସିଂହ",
+    "பகத் சிங்",
+    "భగత్‌ సింగ్",
+    "ಸರ್ದಾರ್ ಭಗತ್ ಸಿಂಗ್",
+    "ഭഗത് സിംഗ്"
+  ],
+  "bio": "Indian revolutionary. Born in 1907, died in 1931.",
+  "bio_license": "CC0-1.0",
+  "born": 1907,
+  "died": 1931,
+  "nationality": [
+    "British Raj"
+  ],
+  "occupations": [
+    "author",
+    "freedom fighter",
+    "revolutionary"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Bhagat_Singh_1929.jpg/500px-Bhagat_Singh_1929.jpg",
+    "credit": "Unknown author Unknown author (Ramnath Photographers, Delhi)",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Bhagat_Singh_1929.jpg"
+  },
+  "wikidata": "Q377808",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Bhagat_Singh",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%AD%E0%A4%97%E0%A4%A4_%E0%A4%B8%E0%A4%BF%E0%A4%82%E0%A4%B9"
+  }
+}

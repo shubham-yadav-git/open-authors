@@ -1,0 +1,26 @@
+{
+  "id": "c-j-box",
+  "name": "C. J. Box",
+  "aliases": [
+    "Charles James Box",
+    "Chuck Box",
+    "Chuck J. Box"
+  ],
+  "bio": "American writer. Born in 1958.",
+  "bio_license": "CC0-1.0",
+  "born": 1958,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "journalist",
+    "writer"
+  ],
+  "works": [],
+  "photo": null,
+  "wikidata": "Q856006",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/C._J._Box"
+  }
+}

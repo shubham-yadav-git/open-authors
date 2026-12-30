@@ -1,0 +1,42 @@
+{
+  "id": "nassim-nicholas-taleb",
+  "name": "Nassim Nicholas Taleb",
+  "aliases": [
+    "Nassim Taleb",
+    "নাছিম নিকোলাছ তালেব",
+    "নাসির নিকোলাস তালিব",
+    "നസീം നിക്കോളാസ് താലിബ്"
+  ],
+  "bio": "Lebanese-American mathematical statistician, option trader, risk analyst and author. Born in 1960. Known for The Black Swan, Fooled by Randomness, The Bed of Procrustes, Antifragile, Skin in the Game.",
+  "bio_license": "CC0-1.0",
+  "born": 1960,
+  "died": null,
+  "nationality": [
+    "Lebanon",
+    "United States"
+  ],
+  "occupations": [
+    "philosopher",
+    "essayist",
+    "mathematician",
+    "statistician"
+  ],
+  "works": [
+    "The Black Swan",
+    "Fooled by Randomness",
+    "The Bed of Procrustes",
+    "Antifragile",
+    "Skin in the Game"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Taleb_mug.JPG/500px-Taleb_mug.JPG",
+    "credit": "Sarah Josephine Taleb",
+    "license": "Attribution",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Taleb_mug.JPG"
+  },
+  "wikidata": "Q333521",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Nassim_Nicholas_Taleb"
+  }
+}

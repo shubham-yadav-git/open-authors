@@ -1,0 +1,40 @@
+{
+  "id": "jostein-gaarder",
+  "name": "Jostein Gaarder",
+  "aliases": [
+    "Gaarder",
+    "Gaarder, Jostein",
+    "J. Gaarder",
+    "یوستین گوردر",
+    "ইয়স্তেন গার্ডার",
+    "ജോസ്റ്റൈൻ ഗോഡർ"
+  ],
+  "bio": "Norwegian author. Born in 1952. Known for The Solitaire Mystery, Sophie's World.",
+  "bio_license": "CC0-1.0",
+  "born": 1952,
+  "died": null,
+  "nationality": [
+    "Norway"
+  ],
+  "occupations": [
+    "teacher",
+    "novelist",
+    "philosopher",
+    "children's writer"
+  ],
+  "works": [
+    "The Solitaire Mystery",
+    "Sophie's World"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Jostein_Gaarder_Leipziger_Buchmesse_2017_%28cropped%29.jpg/500px-Jostein_Gaarder_Leipziger_Buchmesse_2017_%28cropped%29.jpg",
+    "credit": "Heike Huslage-Koch",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jostein_Gaarder_Leipziger_Buchmesse_2017_(cropped).jpg"
+  },
+  "wikidata": "Q185548",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Jostein_Gaarder"
+  }
+}

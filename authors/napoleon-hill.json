@@ -1,0 +1,43 @@
+{
+  "id": "napoleon-hill",
+  "name": "Napoleon Hill",
+  "aliases": [
+    "Oliver Napoleon Hill",
+    "نپولین ہل",
+    "नेपोलिअन हिल",
+    "नेपोलियन हिल",
+    "নেপোলিয়ন হিল",
+    "ਨੇਪੋਲੀਅਨ ਹਿਲ",
+    "નેપોલિયન હિલ",
+    "நெப்போலியன் ஹில்"
+  ],
+  "bio": "American author. Born in 1883, died in 1970. Known for Think and Grow Rich, The Law of Success.",
+  "bio_license": "CC0-1.0",
+  "born": 1883,
+  "died": 1970,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "writer",
+    "essayist",
+    "journalist",
+    "professor"
+  ],
+  "works": [
+    "Think and Grow Rich",
+    "The Law of Success"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Napoleon_Hill_headshot.jpg/500px-Napoleon_Hill_headshot.jpg",
+    "credit": "Unknown author Unknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Napoleon_Hill_headshot.jpg"
+  },
+  "wikidata": "Q311644",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Napoleon_Hill",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A5%8B%E0%A4%B2%E0%A4%BF%E0%A4%AF%E0%A4%A8_%E0%A4%B9%E0%A4%BF%E0%A4%B2"
+  }
+}

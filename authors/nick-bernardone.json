@@ -1,0 +1,22 @@
+{
+  "id": "nick-bernardone",
+  "name": "Nick Bernardone",
+  "aliases": [],
+  "bio": "American writer. Born in 1985.",
+  "bio_license": "CC0-1.0",
+  "born": 1985,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "writer",
+    "academic"
+  ],
+  "works": [],
+  "photo": null,
+  "wikidata": "Q7026776",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Nick_Bernardone"
+  }
+}

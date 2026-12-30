@@ -1,0 +1,53 @@
+{
+  "id": "arthur-conan-doyle",
+  "name": "Arthur Conan Doyle",
+  "aliases": [
+    "Arthur Conan, Sir Doyle",
+    "Arthur Ignatius Conan Doyle",
+    "Conan Doyle",
+    "Sir A. Conan Doyle",
+    "Sir Arthur Conan Doyle",
+    "Sir Arthur Ignatius Conan Doyle",
+    "آرتھر کانن ڈائل",
+    "आर्थर कॉनन डॉयल",
+    "आर्थर कोनन डॉयल",
+    "सर आर्थर कॉनन डॉयल",
+    "আর্থার কোনান ডয়েল",
+    "আৰ্থাৰ কোনান ডয়েল",
+    "ਸਰ ਆਰਥਰ ਕਾਨਨ ਡੌਇਲ",
+    "ஆர்தர் கொனன் டொயில்",
+    "సర్ ఆర్థర్ కోనన్ డోయల్",
+    "ಆರ್ಥರ್ ಕೊನನ್ ಡಾಯ್ಲ್",
+    "ആർതർ കോനൻ ഡോയൽ"
+  ],
+  "bio": "British writer and physician. Born in 1859, died in 1930. Known for canon of Sherlock Holmes, The Lost World.",
+  "bio_license": "CC0-1.0",
+  "born": 1859,
+  "died": 1930,
+  "nationality": [
+    "United Kingdom of Great Britain and Ireland",
+    "United Kingdom"
+  ],
+  "occupations": [
+    "physician",
+    "physician writer",
+    "novelist",
+    "essayist"
+  ],
+  "works": [
+    "canon of Sherlock Holmes",
+    "The Lost World"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Arthur_Conan_Doyle_by_Walter_Benington%2C_1914.png/500px-Arthur_Conan_Doyle_by_Walter_Benington%2C_1914.png",
+    "credit": "Walter Benington",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Arthur_Conan_Doyle_by_Walter_Benington,_1914.png"
+  },
+  "wikidata": "Q35610",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Arthur_Conan_Doyle",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%B0_%E0%A4%95%E0%A5%89%E0%A4%A8%E0%A4%A8_%E0%A4%A1%E0%A5%89%E0%A4%AF%E0%A4%B2"
+  }
+}

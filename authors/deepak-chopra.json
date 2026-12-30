@@ -1,0 +1,44 @@
+{
+  "id": "deepak-chopra",
+  "name": "Deepak Chopra",
+  "aliases": [
+    "دیپک چوپڑا",
+    "दीपक चोपड़ा",
+    "दीपक चोप्रा",
+    "দীপক চোপড়া",
+    "ਦੀਪਕ ਚੋਪੜਾ",
+    "ଦୀପକ ଚୋପ୍ରା",
+    "தீபக் சோப்ரா",
+    "దీపక్ చోప్రా",
+    "ദീപക് ചോപ്ര"
+  ],
+  "bio": "Indian-born American author and alternative-medicine advocate, physician and public speaker. Born in 1946. Known for The Seven Spiritual Laws of Success, You Are the Universe: Discovering Your Cosmic Self and Why It Matters.",
+  "bio_license": "CC0-1.0",
+  "born": 1946,
+  "died": null,
+  "nationality": [
+    "India"
+  ],
+  "occupations": [
+    "motivational speaker",
+    "writer",
+    "physician",
+    "internist"
+  ],
+  "works": [
+    "The Seven Spiritual Laws of Success",
+    "You Are the Universe: Discovering Your Cosmic Self and Why It Matters"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Deepak_Chopra.jpg/500px-Deepak_Chopra.jpg",
+    "credit": "Mitchell Aidelbaum",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Deepak_Chopra.jpg"
+  },
+  "wikidata": "Q318506",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Deepak_Chopra",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%A6%E0%A5%80%E0%A4%AA%E0%A4%95_%E0%A4%9A%E0%A5%8B%E0%A4%AA%E0%A4%A1%E0%A4%BC%E0%A4%BE"
+  }
+}

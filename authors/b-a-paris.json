@@ -1,0 +1,33 @@
+{
+  "id": "b-a-paris",
+  "name": "B. A. Paris",
+  "aliases": [
+    "B.A. Paris"
+  ],
+  "bio": "Franco-Irish novelist. Born in 1958.",
+  "bio_license": "CC0-1.0",
+  "born": 1958,
+  "died": null,
+  "nationality": [
+    "United Kingdom",
+    "France"
+  ],
+  "occupations": [
+    "writer",
+    "novelist",
+    "teacher",
+    "economist"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Baparis.jpg/500px-Baparis.jpg",
+    "credit": "Liv.santini",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Baparis.jpg"
+  },
+  "wikidata": "Q55389841",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/B._A._Paris"
+  }
+}

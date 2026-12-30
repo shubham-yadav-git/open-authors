@@ -1,0 +1,44 @@
+{
+  "id": "stephen-fry",
+  "name": "Stephen Fry",
+  "aliases": [
+    "Sir Stephen Fry",
+    "Sir Stephen John Fry",
+    "Stephen John Fry",
+    "اسٹیون فرائی",
+    "স্টিভেন ফ্রাই",
+    "സ്റ്റീഫൻ ഫ്രൈ"
+  ],
+  "bio": "British comedian, actor, writer, presenter, and activist. Born in 1957. Known for Stephen Fry: The Secret Life of the Manic Depressive, Making History, The Hippopotamus, Moab Is My Washpot, The Stars' Tennis Balls.",
+  "bio_license": "CC0-1.0",
+  "born": 1957,
+  "died": null,
+  "nationality": [
+    "United Kingdom",
+    "Austria"
+  ],
+  "occupations": [
+    "actor",
+    "comedian",
+    "television presenter",
+    "screenwriter"
+  ],
+  "works": [
+    "Stephen Fry: The Secret Life of the Manic Depressive",
+    "Making History",
+    "The Hippopotamus",
+    "Moab Is My Washpot",
+    "The Stars' Tennis Balls"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Stephen_Fry_at_Berlinale_2024_Ausschnitt.jpg/500px-Stephen_Fry_at_Berlinale_2024_Ausschnitt.jpg",
+    "credit": "Elena Ternovaja",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stephen_Fry_at_Berlinale_2024_Ausschnitt.jpg"
+  },
+  "wikidata": "Q192912",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Stephen_Fry"
+  }
+}

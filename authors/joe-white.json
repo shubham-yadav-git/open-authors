@@ -1,0 +1,21 @@
+{
+  "id": "joe-white",
+  "name": "Joe White",
+  "aliases": [],
+  "bio": null,
+  "bio_license": "CC0-1.0",
+  "born": null,
+  "died": null,
+  "nationality": [
+    "United Kingdom"
+  ],
+  "occupations": [
+    "playwright"
+  ],
+  "works": [],
+  "photo": null,
+  "wikidata": "Q140303933",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Joe_White_%28writer%29"
+  }
+}

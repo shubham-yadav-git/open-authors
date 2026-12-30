@@ -1,0 +1,36 @@
+{
+  "id": "jon-kabat-zinn",
+  "name": "Jon Kabat-Zinn",
+  "aliases": [
+    "Jon Kabat",
+    "জন কাবাট-জিন"
+  ],
+  "bio": "American professor emeritus of medicine and the creator of the Stress Reduction Clinic and the Center for Mindfulness in Medicine. Born in 1944. Known for Wherever you go, there you are, Full Catastrophe Living.",
+  "bio_license": "CC0-1.0",
+  "born": 1944,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "molecular biologist",
+    "writer",
+    "university teacher",
+    "psychologist"
+  ],
+  "works": [
+    "Wherever you go, there you are",
+    "Full Catastrophe Living"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Jon_Kabat-Zinn_%282018%29.png/500px-Jon_Kabat-Zinn_%282018%29.png",
+    "credit": "ExperienceLifeMag",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jon_Kabat-Zinn_(2018).png"
+  },
+  "wikidata": "Q1381788",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Jon_Kabat-Zinn"
+  }
+}

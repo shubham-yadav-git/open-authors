@@ -1,0 +1,30 @@
+{
+  "id": "kehinde-andrews",
+  "name": "Kehinde Andrews",
+  "aliases": [
+    "Kehinde Nkosi Andrews"
+  ],
+  "bio": "British academic. Born in 1983.",
+  "bio_license": "CC0-1.0",
+  "born": 1983,
+  "died": null,
+  "nationality": [
+    "United Kingdom"
+  ],
+  "occupations": [
+    "sociologist",
+    "university teacher"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Kehinde_Andrews.jpg/500px-Kehinde_Andrews.jpg",
+    "credit": "Nexus Institute",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kehinde_Andrews.jpg"
+  },
+  "wikidata": "Q47513707",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Kehinde_Andrews"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "caroline-kepnes",
+  "name": "Caroline Kepnes",
+  "aliases": [],
+  "bio": "American writer. Born in 1976.",
+  "bio_license": "CC0-1.0",
+  "born": 1976,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "writer",
+    "screenwriter",
+    "journalist"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Caroline_Kepnes%2C_2019.png/500px-Caroline_Kepnes%2C_2019.png",
+    "credit": "TimDuncan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Caroline_Kepnes,_2019.png"
+  },
+  "wikidata": "Q31191441",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Caroline_Kepnes"
+  }
+}

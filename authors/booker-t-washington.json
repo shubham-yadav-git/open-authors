@@ -1,0 +1,42 @@
+{
+  "id": "booker-t-washington",
+  "name": "Booker T. Washington",
+  "aliases": [
+    "Booker Taliaferro Washington",
+    "Booker Washington",
+    "بوکر ٹی واشنگٹن",
+    "बुकर टी वाशिंगटन",
+    "बूकर टी. वॉशिंग्टन",
+    "বুকার টালিয়াফেরো ওয়াশিংটন",
+    "বুকাৰ টি ৱাচিংটন",
+    "બુકર ટી.વોશિંગ્ટન",
+    "బుకర్ టి. వాషింగ్టన్",
+    "ബുക്കർ ടി. വാഷിങ്ടൺ"
+  ],
+  "bio": "African-American educator, author, orator, and advisor. Born in 1856, died in 1915.",
+  "bio_license": "CC0-1.0",
+  "born": 1856,
+  "died": 1915,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "educator",
+    "writer",
+    "autobiographer",
+    "pedagogue"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Booker_T._Washington_by_Francis_Benjamin_Johnston%2C_c._1895.jpg/500px-Booker_T._Washington_by_Francis_Benjamin_Johnston%2C_c._1895.jpg",
+    "credit": "Frances Benjamin Johnston",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Booker_T._Washington_by_Francis_Benjamin_Johnston,_c._1895.jpg"
+  },
+  "wikidata": "Q319871",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Booker_T._Washington",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%AC%E0%A5%81%E0%A4%95%E0%A4%B0_%E0%A4%9F%E0%A5%80_%E0%A4%B5%E0%A4%BE%E0%A4%B6%E0%A4%BF%E0%A4%82%E0%A4%97%E0%A4%9F%E0%A4%A8"
+  }
+}

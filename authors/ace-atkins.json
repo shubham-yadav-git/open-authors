@@ -1,0 +1,30 @@
+{
+  "id": "ace-atkins",
+  "name": "Ace Atkins",
+  "aliases": [
+    "ایس ایٹکنز"
+  ],
+  "bio": "American writer. Born in 1970.",
+  "bio_license": "CC0-1.0",
+  "born": 1970,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "journalist",
+    "novelist"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Ace_Atkins_Natick_MA_2013.jpg/500px-Ace_Atkins_Natick_MA_2013.jpg",
+    "credit": "Tim Pierce",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ace_Atkins_Natick_MA_2013.jpg"
+  },
+  "wikidata": "Q2822929",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Ace_Atkins"
+  }
+}

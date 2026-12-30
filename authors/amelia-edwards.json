@@ -1,0 +1,35 @@
+{
+  "id": "amelia-edwards",
+  "name": "Amelia Edwards",
+  "aliases": [
+    "Amelia (Ann) Blandford Edwards",
+    "Amelia Ann Blanford Edwards",
+    "Amelia B. Edwards"
+  ],
+  "bio": "English novelist, journalist, traveller and egyptologist. Born in 1831, died in 1892.",
+  "bio_license": "CC0-1.0",
+  "born": 1831,
+  "died": 1892,
+  "nationality": [
+    "United Kingdom of Great Britain and Ireland",
+    "United Kingdom"
+  ],
+  "occupations": [
+    "anthropologist",
+    "writer",
+    "journalist",
+    "archaeologist"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Amelia_B_Edwards_1890_in_Amerika.jpg",
+    "credit": "unbekannt - entweder der Verlag oder eine Zeitung",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Amelia_B_Edwards_1890_in_Amerika.jpg"
+  },
+  "wikidata": "Q437356",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Amelia_Edwards"
+  }
+}

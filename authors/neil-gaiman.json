@@ -1,0 +1,46 @@
+{
+  "id": "neil-gaiman",
+  "name": "Neil Gaiman",
+  "aliases": [
+    "Gaiman, Neil Richard MacKinnon",
+    "N. Gaiman",
+    "N. R. Gaiman",
+    "Neil Richard Gaiman",
+    "Neil Richard MacKinnon Gaiman",
+    "নীল গেইম্যান",
+    "நீல் கெய்மென்",
+    "నీల్ గైమాన్",
+    "നീൽ ഗൈമന്‍‍"
+  ],
+  "bio": "English writer. Born in 1960. Known for The Sandman, American Gods, Stardust, Coraline, The Graveyard Book.",
+  "bio_license": "CC0-1.0",
+  "born": 1960,
+  "died": null,
+  "nationality": [
+    "United Kingdom"
+  ],
+  "occupations": [
+    "beekeeper",
+    "comics writer",
+    "novelist",
+    "journalist"
+  ],
+  "works": [
+    "The Sandman",
+    "American Gods",
+    "Stardust",
+    "Coraline",
+    "The Graveyard Book"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Kyle-cassidy-neil-gaiman-April-2013.jpg/500px-Kyle-cassidy-neil-gaiman-April-2013.jpg",
+    "credit": "Kyle Cassidy",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kyle-cassidy-neil-gaiman-April-2013.jpg"
+  },
+  "wikidata": "Q210059",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Neil_Gaiman"
+  }
+}

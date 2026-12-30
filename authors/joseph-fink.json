@@ -1,0 +1,30 @@
+{
+  "id": "joseph-fink",
+  "name": "Joseph Fink",
+  "aliases": [],
+  "bio": "Writer and producer. Known for Welcome to Night Vale.",
+  "bio_license": "CC0-1.0",
+  "born": null,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "writer",
+    "producer",
+    "podcaster",
+    "voice actor"
+  ],
+  "works": [
+    "Welcome to Night Vale"
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Joseph_Fink.jpg",
+    "credit": "Selena N. B. H. from Fayetteville, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Joseph_Fink.jpg"
+  },
+  "wikidata": "Q107037216",
+  "wikipedia": {}
+}

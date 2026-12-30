@@ -1,0 +1,35 @@
+{
+  "id": "michael-porter",
+  "name": "Michael Porter",
+  "aliases": [
+    "Michael E. Porter",
+    "Michael Eugene Porter"
+  ],
+  "bio": "American engineer and economist. Born in 1947. Known for Porter's five forces analysis.",
+  "bio_license": "CC0-1.0",
+  "born": 1947,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "economist",
+    "mechanical engineer",
+    "military flight engineer",
+    "university teacher"
+  ],
+  "works": [
+    "Porter's five forces analysis"
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Michael_porter.jpg",
+    "credit": "Yesicavaldez",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Michael_porter.jpg"
+  },
+  "wikidata": "Q272146",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Michael_Porter"
+  }
+}

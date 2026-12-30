@@ -1,0 +1,31 @@
+{
+  "id": "jeffrey-cranor",
+  "name": "Jeffrey Cranor",
+  "aliases": [],
+  "bio": "Writer and producer. Born in 1975. Known for Welcome to Night Vale, Within the Wires.",
+  "bio_license": "CC0-1.0",
+  "born": 1975,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "writer",
+    "producer",
+    "podcaster",
+    "voice actor"
+  ],
+  "works": [
+    "Welcome to Night Vale",
+    "Within the Wires"
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Jeffrey_Cranor.jpg",
+    "credit": "Selena N. B. H. from Fayetteville, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jeffrey_Cranor.jpg"
+  },
+  "wikidata": "Q107037215",
+  "wikipedia": {}
+}

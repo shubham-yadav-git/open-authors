@@ -1,0 +1,35 @@
+{
+  "id": "hank-phillippi-ryan",
+  "name": "Hank Phillippi Ryan",
+  "aliases": [
+    "Harriet Ann Sablosky",
+    "Harriet Phillippi Ryan"
+  ],
+  "bio": "American writer. Born in 1951. Known for The Other Woman.",
+  "bio_license": "CC0-1.0",
+  "born": 1951,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "novelist",
+    "investigative journalist",
+    "writer",
+    "television journalist"
+  ],
+  "works": [
+    "The Other Woman"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Hank_Phillippi_Ryan_at_San_Diego_Writers_Festival_2025_%28crop%29.jpg/500px-Hank_Phillippi_Ryan_at_San_Diego_Writers_Festival_2025_%28crop%29.jpg",
+    "credit": "Rosiestep",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hank_Phillippi_Ryan_at_San_Diego_Writers_Festival_2025_(crop).jpg"
+  },
+  "wikidata": "Q5648440",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Hank_Phillippi_Ryan"
+  }
+}

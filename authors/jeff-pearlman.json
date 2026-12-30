@@ -1,0 +1,27 @@
+{
+  "id": "jeff-pearlman",
+  "name": "Jeff Pearlman",
+  "aliases": [],
+  "bio": "American sportswriter. Born in 1972.",
+  "bio_license": "CC0-1.0",
+  "born": 1972,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "sports journalist"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Jeff_Pearlman_5204019.jpg/500px-Jeff_Pearlman_5204019.jpg",
+    "credit": "Frypie",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jeff_Pearlman_5204019.jpg"
+  },
+  "wikidata": "Q15489494",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Jeff_Pearlman"
+  }
+}

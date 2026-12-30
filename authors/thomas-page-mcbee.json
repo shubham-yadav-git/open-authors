@@ -1,0 +1,32 @@
+{
+  "id": "thomas-page-mcbee",
+  "name": "Thomas Page McBee",
+  "aliases": [
+    "تھامس پیج میک بی"
+  ],
+  "bio": "American transgender author, film and TV writer, and reporter. Born in 1981.",
+  "bio_license": "CC0-1.0",
+  "born": 1981,
+  "died": null,
+  "nationality": [
+    "United States"
+  ],
+  "occupations": [
+    "writer",
+    "film producer",
+    "journalist",
+    "author"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Thomas_Page_McBee_%28born_1981%29_in_the_video_%27Una_historia_de_violencia_con_Thomas_Page_McBee%27.png",
+    "credit": "Código Nuevo",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Thomas_Page_McBee_(born_1981)_in_the_video_%27Una_historia_de_violencia_con_Thomas_Page_McBee%27.png"
+  },
+  "wikidata": "Q110558895",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Thomas_Page_McBee"
+  }
+}

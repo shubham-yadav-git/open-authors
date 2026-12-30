@@ -1,0 +1,33 @@
+{
+  "id": "satya-vyas",
+  "name": "Satya Vyas",
+  "aliases": [
+    "ستیہ ویاس",
+    "सत्य व्यास",
+    "सत्या व्यास",
+    "সত্য ব্যাস"
+  ],
+  "bio": "Indian writer. Born in 1980.",
+  "bio_license": "CC0-1.0",
+  "born": 1980,
+  "died": null,
+  "nationality": [
+    "India"
+  ],
+  "occupations": [
+    "writer"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Satya_Vyas.jpg/500px-Satya_Vyas.jpg",
+    "credit": "WikiPanti",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Satya_Vyas.jpg"
+  },
+  "wikidata": "Q103921148",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Satya_Vyas",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A4%A4%E0%A5%8D%E0%A4%AF_%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B8"
+  }
+}

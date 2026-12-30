@@ -1,0 +1,31 @@
+{
+  "id": "kelley-armstrong",
+  "name": "Kelley Armstrong",
+  "aliases": [
+    "Sarah",
+    "কেলি আর্মস্ট্রং"
+  ],
+  "bio": "Canadian writer. Born in 1968.",
+  "bio_license": "CC0-1.0",
+  "born": 1968,
+  "died": null,
+  "nationality": [
+    "Canada"
+  ],
+  "occupations": [
+    "novelist",
+    "writer"
+  ],
+  "works": [],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Kelley_Armstrong.jpg",
+    "credit": "The original uploader was Phil Boswell at English Wikipedia .",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Kelley_Armstrong.jpg"
+  },
+  "wikidata": "Q443820",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Kelley_Armstrong"
+  }
+}

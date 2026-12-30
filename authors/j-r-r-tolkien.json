@@ -1,0 +1,57 @@
+{
+  "id": "j-r-r-tolkien",
+  "name": "J. R. R. Tolkien",
+  "aliases": [
+    "J-R-R Tolkien",
+    "J.R.R Tolkien",
+    "J.R.R. Tolkien",
+    "John R. R. Tolkien",
+    "John Ronald Reuel Tolkien",
+    "John Tolkien",
+    "Tolkien",
+    "جان رونالڈ روئل ٹولکین",
+    "जे. आर. आर. टोल्किन",
+    "जे.आर.आर. टॉल्कीन",
+    "जे॰आर॰आर॰ टोल्किन",
+    "जॉन रोनल्ड राउल टोल्किन",
+    "জে আৰ আৰ টল্কিন",
+    "জে. আর. আর. টলকিন",
+    "ਜੇ ਆਰ ਆਰ ਟੋਲਕੀਅਨ",
+    "ஜே. ஆர். ஆர். டோல்கீன்",
+    "జె. ఆర్. ఆర్. టోల్కీన్",
+    "ಜಾನ್ ರೊನಾಲ್ದ್ ರಿಯುಲ್ ಟೊಲ್ಕಿನ್",
+    "ജെ.ആർ.ആർ. റ്റോൾകീൻ"
+  ],
+  "bio": "English writer and philologist. Born in 1892, died in 1973. Known for The Hobbit, The Lord of the Rings, The Silmarillion, Tree and Leaf, Roverandom.",
+  "bio_license": "CC0-1.0",
+  "born": 1892,
+  "died": 1973,
+  "nationality": [
+    "United Kingdom"
+  ],
+  "occupations": [
+    "linguist",
+    "poet",
+    "university teacher",
+    "children's writer"
+  ],
+  "works": [
+    "The Hobbit",
+    "The Lord of the Rings",
+    "The Silmarillion",
+    "Tree and Leaf",
+    "Roverandom"
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/J._R._R._Tolkien%2C_ca._1925.jpg/500px-J._R._R._Tolkien%2C_ca._1925.jpg",
+    "credit": "Unknown photo studio commissioned by Tolkien's students 1925/6 (private communication from Catherine McIlwaine, Tolkien Archivist, Bodleian Library)",
+    "license": "Public domain",
+    "license_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:J._R._R._Tolkien,_ca._1925.jpg"
+  },
+  "wikidata": "Q892",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/J._R._R._Tolkien",
+    "hi": "https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A5%87%E0%A5%B0%E0%A4%86%E0%A4%B0%E0%A5%B0%E0%A4%86%E0%A4%B0%E0%A5%B0_%E0%A4%9F%E0%A5%8B%E0%A4%B2%E0%A5%8D%E0%A4%95%E0%A4%BF%E0%A4%A8"
+  }
+}
